@@ -1,325 +1,140 @@
 # htmx Documentation Index
 
-> htmx - high power tools for HTML. Access modern browser features directly from HTML, rather than using JavaScript.
-
-**Source**: [bigskysoftware/htmx](https://github.com/bigskysoftware/htmx) @ `749d5f2`
-**Indexed**: 2026-01-10
-**Files**: 180 markdown files
+> Sources: 1 | Entries: 115 | Generated: 2026-12-16T09:58:17Z
+> Generated from `index.yaml` — do not edit directly
 
 ---
 
-## Core Documentation
+## Api
 
-| Topic | File | Description |
-|-------|------|-------------|
-| Main Documentation | `docs.md` | Complete htmx guide: introduction, installing, AJAX, triggers, swapping, inheritance, boosting, WebSockets, SSE, history, validation, animations, extensions, events, security, configuration |
-| Quick Reference | `reference.md` | Attribute tables, CSS classes, request/response headers, events, configuration options |
-| JavaScript API | `api.md` | Helper methods for extension development: `htmx.ajax()`, `htmx.addClass()`, `htmx.process()`, `htmx.trigger()`, event handling |
-| Events Reference | `events.md` | All htmx events: lifecycle events, request events, history events, SSE/WebSocket events |
-| QUIRKS | `QUIRKS.md` | Library quirks and edge cases to be aware of |
-| Server Examples | `server-examples.md` | Backend integration examples for various languages/frameworks |
+- **Javascript API** `htmx-docs:api.md` - Describes the htmx JavaScript API for making requests, configuring behavior, managing events, and manipulating DOM content and classes.
 
----
+## Guide
 
-## Attributes
+- **A Real World React -> htmx Port** `htmx-docs:essays/a-real-world-react-to-htmx-port.md` - Summarizes Contexte's migration from a React interface to Django templates and htmx, reporting changes in code size, dependencies, performance, and team workflow.
+- **A Real World wasm to htmx Port** `htmx-docs:essays/a-real-world-wasm-to-htmx-port.md` - Describes Sidekick's rewrite from a Rust and WebAssembly-heavy architecture to a server-rendered htmx application, reporting lower code complexity and faster feature delivery.
+- **Animations** `htmx-docs:examples/animations.md` - Covers CSS transitions and htmx swap lifecycle classes for animating changed, removed, and added content, as well as indicating requests in progress. It also demonstrates the class-tools extension and the View Transitions API.
+- **Another Real World React -> htmx Port** `htmx-docs:essays/another-real-world-react-to-htmx-port.md` - Reports on OpenUnited's migration from React to htmx, including reductions in code and files and the team's reported development experience.
+- **Building htmx Extensions** `htmx-docs:extensions/building.md` - Explains how to define an htmx extension and implement extension points for initialization, events, response transforms, swapping, and parameter encoding.
+- **Complexity Budget** `htmx-docs:essays/complexity-budget.md` - Discusses how software teams allocate and manage application complexity, including ways architectural interventions can inadvertently increase it.
+- **Does Hypermedia Scale?** `htmx-docs:essays/does-hypermedia-scale.md` - Examines whether hypermedia-driven applications scale across system nodes, performance, feature count and complexity, and team size. It argues that performance and feature scaling are often strong, while deep client-side features and very large teams introduce caveats.
+- **HATEOAS** `htmx-docs:essays/hateoas.md` - Explains Hypermedia as the Engine of Application State through HTML examples, showing how server-provided links and forms expose available actions as resource state changes. It contrasts this self-describing interaction model with JSON APIs that rely on out-of-band client knowledge.
+- **How Did REST Come To Mean The Opposite of REST?** `htmx-docs:essays/how-did-rest-come-to-mean-the-opposite-of-rest.md` - Traces how REST came to be commonly associated with HTTP-and-JSON APIs despite its original hypermedia-centered architectural constraints. It recounts the influence of XML-RPC, AJAX, the Richardson Maturity Model, and SPAs, and distinguishes RESTful hypermedia systems from RPC-style APIs.
+- **Hypermedia APIs vs. Data APIs** `htmx-docs:essays/hypermedia-apis-vs-data-apis.md` - Compares the design needs of hypermedia APIs and data APIs, including their different approaches to change, versioning, and consumers. It illustrates how UI-driven endpoints can support hypermedia needs while data APIs prioritize stable machine consumption.
+- **Hypermedia Clients** `htmx-docs:essays/hypermedia-clients.md` - Explains why a hypermedia API needs an appropriate client to interpret and present its responses, and why adding links to JSON alone does not create a complete REST system. It argues that browsers are practical, capable hypermedia clients and discusses the complexity of building alternatives.
+- **Hypermedia-Driven Applications** `htmx-docs:essays/hypermedia-driven-applications.md` - Introduces the Hypermedia-Driven Application architecture as a synthesis of multi-page and single-page applications. It describes declarative HTML interactions, server responses in hypermedia, and scripting as an optional enhancement.
+- **Hypermedia-Friendly Scripting** `htmx-docs:essays/hypermedia-friendly-scripting.md` - Sets out practices for adding JavaScript to hypermedia-driven applications while preserving HATEOAS, including suitable client-side state, events, and isolated islands.
+- **Is htmx Just Another JavaScript Framework?** `htmx-docs:essays/is-htmx-another-javascript-framework.md` - Examines whether htmx should be considered a framework and how its HTML-first approach, browser compatibility, and narrow scope distinguish it from JavaScript UI frameworks.
+- **Locality of Behaviour (LoB)** `htmx-docs:essays/locality-of-behaviour.md` - Explains locality of behaviour as a design principle for making code behavior clear at its point of use, and examines tradeoffs with DRY and separation of concerns.
+- **Model/View/Controller (MVC)** `htmx-docs:essays/mvc.md` - Introduces the MVC pattern and shows how server-side models, views, and thin controllers can support separate HTML and JSON APIs while reusing domain logic.
+- **Next.js to htmx — A Real World Example** `htmx-docs:essays/a-real-world-nextjs-to-htmx-port.md` - Describes migrating an open-source URL shortener from Next.js to HTML and htmx, with reported reductions in dependencies, build time, and site size.
+- **Preserving File Inputs after Form Errors** `htmx-docs:examples/file-upload-input.md` - Explains how to retain a selected file when a server returns form validation errors, using hx-preserve or positioning the file input outside the swapped form. It describes associating an external input with a form using the form attribute.
+- **REST - Explained For Beginners** `htmx-docs:essays/rest-explained.md` - Introduces REST by summarizing key ideas from Roy Fielding's dissertation, including client-server architecture, statelessness, caching, and the uniform interface. It explains resources, representations, self-descriptive messages, and HATEOAS using accessible HTML examples.
+- **REST Copypasta** `htmx-docs:essays/rest-copypasta.md` - Offers humorous ready-to-copy critiques distinguishing REST architecture from JSON/RPC APIs, emphasizing hypermedia and the Web.
+- **SPA Alternative** `htmx-docs:essays/spa-alternative.md` - Presents HTML-centric development as an alternative to SPA architectures, describing how hypermedia and htmx can add interactivity while retaining web conventions.
+- **Server-Side Examples** `htmx-docs:server-examples.md` - Points to community examples and integrations for using htmx with server-side frameworks and languages, including Django, Rails, Spring, Go, and others.
+- **Splitting Your Data &amp; Application APIs: Going Further** `htmx-docs:essays/splitting-your-apis.md` - Argues that separating general-purpose data APIs from application APIs is only a first step; application APIs can also use HTML hypermedia to serve evolving UI needs. It describes how htmx and server-rendered endpoints can reduce concerns about API churn while retaining a stable data API.
+- **Template Fragments** `htmx-docs:essays/template-fragments.md` - Explains how template fragments enable partial rendering without splitting related markup across multiple files, and lists implementations in several languages and template engines.
+- **Two Approaches To Decoupling** `htmx-docs:essays/two-approaches-to-decoupling.md` - Compares application-level decoupling through JSON APIs with network-level decoupling through REST and hypermedia, explaining their different change and compatibility tradeoffs.
+- **Updating Other Content** `htmx-docs:examples/update-other-content.md` - Explains four approaches to refreshing content elsewhere on the page after an action: expanding the target, out-of-band swaps, custom events, and path dependencies. It compares the tradeoffs and recommends choosing the simplest approach that fits the UI.
+- **Vendoring** `htmx-docs:essays/vendoring.md` - Explains copying dependencies into a project and weighs vendoring's visibility and control against transitive dependency management, supply-chain, and update challenges.
+- **Web Components** `htmx-docs:examples/web-components.md` - Explains how to make htmx process elements inside a web component's shadow DOM and how selector scope behaves there. It introduces host and global selector options for accessing component or document content.
+- **Web Components Work Great with htmx** `htmx-docs:essays/webcomponents-work-great.md` - Demonstrates using Web Components alongside htmx to encapsulate interactive controls in server-rendered HTML, and discusses DOM lifecycles and Shadow DOM support.
+- **When Should You Use Hypermedia?** `htmx-docs:essays/when-to-use-hypermedia.md` - Discusses where hypermedia is a good fit, including text- and image-oriented, CRUD, and nested interfaces, and where it is less suitable, such as offline or highly dynamic client-side interactions. It recommends a pragmatic transitional approach that combines techniques where appropriate.
+- **Why Gumroad Didn't Choose htmx** `htmx-docs:essays/why-gumroad-didnt-choose-htmx.md` - Explains Gumroad's decision to use React and Next.js instead of htmx for Helper, citing the product's complex interactions, real-time collaboration, tooling, and UX needs.
+- **Why htmx Does Not Have a Build Step** `htmx-docs:essays/no-build-step.md` - Explains the benefits and costs of writing htmx as plain JavaScript without a conventional build step, including maintainability, debugging, static types, and browser support.
+- **htmx 1.x Compatibility Extension** `htmx-docs:extensions/htmx-1-compat.md` - Eases migration from htmx 1.x to htmx 2 by restoring several removed attributes and prior defaults. Clarifies which compatibility changes and legacy browser support are not provided.
+- **htmx Head Tag Support Extension** `htmx-docs:extensions/head-support.md` - Adds response head elements to the existing document head, using merge or append behavior according to request type and configuration. Describes preservation, re-evaluation, and lifecycle events.
+- **htmx Idiomorph Extension** `htmx-docs:extensions/idiomorph.md` - Adds DOM morphing as an htmx swap strategy to preserve existing nodes while updating the page. Describes installation and the morph, morph:outerHTML, and morph:innerHTML strategies.
+- **htmx Preload Extension** `htmx-docs:extensions/preload.md` - Preloads eligible GET resources into the browser cache before users request them, improving perceived navigation speed. Explains installation, triggers, forms, images, configuration, and tradeoffs in bandwidth and server load.
+- **htmx Response Targets Extension** `htmx-docs:extensions/response-targets.md` - Routes responses to different DOM targets based on HTTP status codes using hx-target-[CODE] attributes. Covers error targets, wildcard matching, configuration, and interaction with HX-Retarget.
+- **htmx Server Sent Event (SSE) Extension** `htmx-docs:extensions/sse.md` - Connects HTML elements to Server-Sent Event streams and swaps named or unnamed event data into the page in real time. Covers installation, event-triggered requests, reconnection, events, and migration from hx-sse.
+- **htmx Web Socket extension** `htmx-docs:extensions/ws.md` - Enables bidirectional WebSocket communication from HTML, including receiving out-of-band swaps and sending serialized form data. Covers setup, reconnecting, configuration, events, and migration from hx-ws.
+- **htmx quirks** `htmx-docs:QUIRKS.md` - Highlights behavior and caveats that can surprise htmx users, including inheritance, swap defaults, response handling, request parameters, history, boosting, and asynchronous loading.
+- **htmx sucks** `htmx-docs:essays/htmx-sucks.md` - Uses satire to present criticisms of htmx, covering its code style, build setup, HTML-centered approach, ecosystem, team model, and tradeoffs against React.
 
-### Core Attributes (Most Common)
+## Navigation
 
-| Attribute | File | Description |
-|-----------|------|-------------|
-| `hx-get` | `attributes/hx-get.md` | Issues a GET request to the specified URL |
-| `hx-post` | `attributes/hx-post.md` | Issues a POST request to the specified URL |
-| `hx-put` | `attributes/hx-put.md` | Issues a PUT request to the specified URL |
-| `hx-patch` | `attributes/hx-patch.md` | Issues a PATCH request to the specified URL |
-| `hx-delete` | `attributes/hx-delete.md` | Issues a DELETE request to the specified URL |
-| `hx-trigger` | `attributes/hx-trigger.md` | Specifies the event that triggers the request (click, change, submit, keyup, etc.) |
-| `hx-target` | `attributes/hx-target.md` | Specifies the target element to be swapped |
-| `hx-swap` | `attributes/hx-swap.md` | Controls how content will swap in (innerHTML, outerHTML, beforeend, afterend, delete, none) |
-| `hx-select` | `attributes/hx-select.md` | Select content to swap in from a response |
-| `hx-vals` | `attributes/hx-vals.md` | Add values to submit with the request (JSON format) |
-| `hx-on*` | `attributes/hx-on.md` | Handle events with inline scripts on elements |
-| `hx-push-url` | `attributes/hx-push-url.md` | Push a URL into the browser location bar to create history |
+- **Alternatives to htmx** `htmx-docs:essays/alternatives.md` - Surveys other hypermedia-oriented libraries and approaches, including Unpoly, Turbo, Datastar, Triptych, and small JavaScript tools.
+- **Documentation** `htmx-docs:docs.md` - Explains htmx fundamentals and how to install and use it for AJAX requests, triggers, targets, swaps, parameters, history, events, validation, security, extensions, and configuration. ⚡ GREP - `grep -n "^## " FILE`
 
-### Additional Attributes
+## Reference
 
-| Attribute | File | Description |
-|-----------|------|-------------|
-| `hx-boost` | `attributes/hx-boost.md` | Progressive enhancement for links and forms |
-| `hx-confirm` | `attributes/hx-confirm.md` | Shows a confirm() dialog before issuing a request |
-| `hx-prompt` | `attributes/hx-prompt.md` | Shows a prompt() before submitting a request |
-| `hx-indicator` | `attributes/hx-indicator.md` | Element to put the htmx-request class on during the request |
-| `hx-disabled-elt` | `attributes/hx-disabled-elt.md` | Adds disabled attribute to specified elements while request is in flight |
-| `hx-include` | `attributes/hx-include.md` | Include additional data in requests |
-| `hx-params` | `attributes/hx-params.md` | Filters the parameters that will be submitted with a request |
-| `hx-headers` | `attributes/hx-headers.md` | Adds to the headers that will be submitted with the request |
-| `hx-sync` | `attributes/hx-sync.md` | Control how requests made by different elements are synchronized |
-| `hx-validate` | `attributes/hx-validate.md` | Force elements to validate themselves before a request |
-| `hx-encoding` | `attributes/hx-encoding.md` | Changes the request encoding type |
-| `hx-request` | `attributes/hx-request.md` | Configures various aspects of the request |
-| `hx-select-oob` | `attributes/hx-select-oob.md` | Select content for out of band swap from a response |
-| `hx-swap-oob` | `attributes/hx-swap-oob.md` | Mark element to swap in from a response (out of band) |
-| `hx-replace-url` | `attributes/hx-replace-url.md` | Replace the URL in the browser location bar |
-| `hx-history` | `attributes/hx-history.md` | Prevent sensitive data being saved to the history cache |
-| `hx-history-elt` | `attributes/hx-history-elt.md` | Element to snapshot and restore during history navigation |
-| `hx-preserve` | `attributes/hx-preserve.md` | Specifies elements to keep unchanged between requests |
-| `hx-ext` | `attributes/hx-ext.md` | Extensions to use for this element |
-| `hx-disable` | `attributes/hx-disable.md` | Disables htmx processing for the given node and children |
-| `hx-inherit` | `attributes/hx-inherit.md` | Control automatic attribute inheritance for child nodes |
-| `hx-disinherit` | `attributes/hx-disinherit.md` | Disable automatic attribute inheritance for child nodes |
-| `hx-vars` | `attributes/hx-vars.md` | (Deprecated) Adds values dynamically to parameters - use hx-vals instead |
+- **Events** `htmx-docs:events.md` - Documents htmx lifecycle, request, history, swapping, validation, and error events, including event details and ways to customize behavior.
+- **HX-Location Response Header** `htmx-docs:headers/hx-location.md` - Triggers client-side navigation through an AJAX request without a full page reload, creating a history entry. JSON values can configure the path, target, swap, request values, and history behavior.
+- **HX-Push-Url Response Header** `htmx-docs:headers/hx-push-url.md` - Pushes a URL into browser history after an htmx response, creating a new back/forward entry. The header can also disable history updates and overrides attribute behavior.
+- **HX-Redirect Response Header** `htmx-docs:headers/hx-redirect.md` - Redirects the browser to a new URL with a full page reload, useful for destinations requiring different document head content or scripts. Contrasts with the AJAX-based HX-Location header.
+- **HX-Replace-Url Response Header** `htmx-docs:headers/hx-replace-url.md` - Replaces the current browser history URL without adding a new history entry. Describes URL and false values and explains how the header overrides the hx-replace-url attribute.
+- **HX-Trigger Response Headers** `htmx-docs:headers/hx-trigger.md` - Uses response headers to dispatch client-side events immediately or after swap and settling. Supports event details, multiple named events, and targeting other elements.
+- **Reference** `htmx-docs:reference.md` - Catalogs htmx attributes, CSS classes, request and response headers, events, JavaScript API methods, and configuration options.
+- **hx-boost** `htmx-docs:attributes/hx-boost.md` - Explains how to enhance ordinary same-origin links and forms into AJAX requests while retaining progressive enhancement and browser history behavior.
+- **hx-confirm** `htmx-docs:attributes/hx-confirm.md` - Explains how to prompt users to confirm an action before a request, and how to customize confirmation using the htmx confirmation event.
+- **hx-delete** `htmx-docs:attributes/hx-delete.md` - Explains how to issue a DELETE request and swap returned HTML, with notes on targets, triggers, and removing an element after a successful deletion.
+- **hx-disable** `htmx-docs:attributes/hx-disable.md` - Disables htmx processing for an element and all descendants, including content that might otherwise contain htmx behavior. The setting cannot be reversed by a child element.
+- **hx-disabled-elt** `htmx-docs:attributes/hx-disabled-elt.md` - Explains how to disable selected elements while a request is in flight using CSS and extended selectors, including multiple and inherited selectors.
+- **hx-disinherit** `htmx-docs:attributes/hx-disinherit.md` - Controls which inherited htmx attributes are blocked for descendants, allowing all or selected attributes to be excluded. Examples demonstrate overriding inherited request behavior in parts of a page.
+- **hx-encoding** `htmx-docs:attributes/hx-encoding.md` - Explains how to set multipart/form-data encoding for requests, commonly to support file uploads, and notes that the attribute is inherited.
+- **hx-ext** `htmx-docs:attributes/hx-ext.md` - Enables one or more htmx extensions for an element and its descendants. Explains inheritance, merging, and how to ignore a parent-enabled extension.
+- **hx-get** `htmx-docs:attributes/hx-get.md` - Explains how to issue a GET request and swap its returned HTML, including controls for target, swap strategy, triggers, parameters, and default behavior.
+- **hx-headers** `htmx-docs:attributes/hx-headers.md` - Explains how to add fixed or dynamically evaluated HTTP headers to requests, including inheritance, CSRF support, and security considerations.
+- **hx-history** `htmx-docs:attributes/hx-history.md` - Prevents the current page state from being stored in htmx's localStorage history cache, which is useful for sensitive content. History restoration then fetches the page from the server.
+- **hx-history-elt** `htmx-docs:attributes/hx-history-elt.md` - Chooses which element htmx snapshots and restores during history navigation, instead of the default body element. Notes that the selected element should remain visible for reliable restoration.
+- **hx-include** `htmx-docs:attributes/hx-include.md` - Explains how to include additional input values in a request using CSS or extended selectors, with notes on inheritance and disabled inputs.
+- **hx-indicator** `htmx-docs:attributes/hx-indicator.md` - Describes how to mark elements with htmx-request during a request to display loading indicators, including CSS selectors, inherited values, and styling options.
+- **hx-inherit** `htmx-docs:attributes/hx-inherit.md` - Manually enables inheritance of selected htmx attributes, particularly when automatic inheritance is disabled globally. Shows how to enable all or named attributes for descendants.
+- **hx-on** `htmx-docs:attributes/hx-on.md` - Describes inline event handlers using hx-on attributes for standard DOM and htmx events, including naming syntax, shorthand forms, and limitations.
+- **hx-params** `htmx-docs:attributes/hx-params.md` - Describes how to filter request parameters by including all, none, selected names, or all except specified names.
+- **hx-patch** `htmx-docs:attributes/hx-patch.md` - Explains how to issue a PATCH request and swap returned HTML, including controls for the target, swap strategy, triggers, and request parameters.
+- **hx-post** `htmx-docs:attributes/hx-post.md` - Explains how to issue a POST request and swap returned HTML, with options for choosing the target, swap strategy, triggers, and submitted data.
+- **hx-preserve** `htmx-docs:attributes/hx-preserve.md` - Keeps identified elements intact when htmx replaces an ancestor by matching their IDs in the response. Covers limitations and preservation during history and out-of-band swaps.
+- **hx-prompt** `htmx-docs:attributes/hx-prompt.md` - Explains how to show a prompt before a request and send the user's response in the HX-Prompt request header.
+- **hx-push-url** `htmx-docs:attributes/hx-push-url.md` - Explains how to add a URL to browser history after a request, including boolean and explicit URL values, cache snapshots, and inherited behavior.
+- **hx-put** `htmx-docs:attributes/hx-put.md` - Explains how to issue a PUT request and swap returned HTML, including controls for the target, swap strategy, triggers, and request parameters.
+- **hx-replace-url** `htmx-docs:attributes/hx-replace-url.md` - Replaces the current browser URL after an htmx request without creating a new history entry. Describes boolean and explicit URL values and its relationship to response headers and hx-push-url.
+- **hx-request** `htmx-docs:attributes/hx-request.md` - Describes request-level options for setting timeouts, credentials, and header suppression using JSON-like or dynamically evaluated values.
+- **hx-select** `htmx-docs:attributes/hx-select.md` - Explains how to select elements from a server response for swapping into the page using a CSS query selector.
+- **hx-select-oob** `htmx-docs:attributes/hx-select-oob.md` - Selects elements from an htmx response to swap out of band, in addition to the primary selected content. Values may include a CSS selector and optional swap strategy.
+- **hx-swap** `htmx-docs:attributes/hx-swap.md` - Documents response swap strategies and modifiers for timing, view transitions, title handling, scrolling, and focus behavior.
+- **hx-swap-oob** `htmx-docs:attributes/hx-swap-oob.md` - Marks response content for swapping into the DOM outside the normal request target. Documents swap strategies, selector targeting, and handling of nested swaps, tables, lists, and SVG content.
+- **hx-sync** `htmx-docs:attributes/hx-sync.md` - Describes how to coordinate requests from multiple elements using drop, abort, replace, and queue strategies, with examples for forms and search.
+- **hx-target** `htmx-docs:attributes/hx-target.md` - Shows how to direct a response swap to an element other than the request source, using CSS selectors and extended relative selectors.
+- **hx-trigger** `htmx-docs:attributes/hx-trigger.md` - Describes event and polling triggers for requests, including filters, timing and queue modifiers, event sources, and multiple trigger specifications.
+- **hx-validate** `htmx-docs:attributes/hx-validate.md` - Explains how to enable HTML5 form validation for elements that do not validate automatically before sending a request.
+- **hx-vals** `htmx-docs:attributes/hx-vals.md` - Explains how to add fixed or dynamically evaluated values to request parameters, including JSON values, JavaScript expressions, and security considerations.
+- **hx-vars** `htmx-docs:attributes/hx-vars.md` - Documents the deprecated mechanism for dynamically adding computed values to htmx request parameters. Warns that its JavaScript expressions can create XSS risks and recommends hx-vals instead.
+- **intercooler.js → htmx Migration Guide** `htmx-docs:migration-guide-intercooler.md` - Maps Intercooler attributes, headers, events, and API methods to htmx equivalents and describes extensions or scripting workarounds where direct equivalents are unavailable.
 
----
+## Tutorial
 
-## HTTP Headers
-
-### Request Headers (Sent by htmx)
-
-| Header | Description |
-|--------|-------------|
-| `HX-Boosted` | Indicates request is via hx-boost |
-| `HX-Current-URL` | Current URL of the browser |
-| `HX-History-Restore-Request` | "true" if request is for history restoration |
-| `HX-Prompt` | User response to hx-prompt |
-| `HX-Request` | Always "true" for htmx requests |
-| `HX-Target` | ID of the target element |
-| `HX-Trigger` | ID of the triggered element |
-| `HX-Trigger-Name` | Name of the triggered element |
-
-### Response Headers (Server to htmx)
-
-| Header | File | Description |
-|--------|------|-------------|
-| `HX-Location` | `headers/hx-location.md` | Client-side redirect without full page reload |
-| `HX-Push-Url` | `headers/hx-push-url.md` | Push new URL into history stack |
-| `HX-Redirect` | `headers/hx-redirect.md` | Client-side redirect to new location |
-| `HX-Refresh` | - | Set to "true" for full page refresh |
-| `HX-Replace-Url` | `headers/hx-replace-url.md` | Replace current URL in location bar |
-| `HX-Reswap` | - | Override how response will be swapped |
-| `HX-Retarget` | - | CSS selector to update content target |
-| `HX-Reselect` | - | CSS selector to choose response part for swap |
-| `HX-Trigger` | `headers/hx-trigger.md` | Trigger client-side events |
-| `HX-Trigger-After-Settle` | `headers/hx-trigger.md` | Trigger events after settle step |
-| `HX-Trigger-After-Swap` | `headers/hx-trigger.md` | Trigger events after swap step |
-
----
-
-## Extensions
-
-| Extension | File | Description |
-|-----------|------|-------------|
-| SSE (Server-Sent Events) | `extensions/sse.md` | Connect to SSE endpoints for real-time updates |
-| WebSockets | `extensions/ws.md` | WebSocket connections for bidirectional communication |
-| Idiomorph | `extensions/idiomorph.md` | Morphing/diffing algorithm for smarter DOM updates |
-| Preload | `extensions/preload.md` | Preload content on hover/focus for faster interactions |
-| Response Targets | `extensions/response-targets.md` | Specify different targets based on response status codes |
-| Head Support | `extensions/head-support.md` | Support for merging `<head>` elements |
-| htmx 1.x Compatibility | `extensions/htmx-1-compat.md` | Compatibility layer for htmx 1.x behavior |
-| Building Extensions | `extensions/building.md` | Guide to creating custom htmx extensions |
-
----
-
-## Examples
-
-### AJAX Patterns
-
-| Example | File | Description |
-|---------|------|-------------|
-| Click to Edit | `examples/click-to-edit.md` | Inline editing pattern |
-| Click to Load | `examples/click-to-load.md` | Load more content on click |
-| Delete Row | `examples/delete-row.md` | Delete table rows with confirmation |
-| Edit Row | `examples/edit-row.md` | Inline row editing in tables |
-| Lazy Load | `examples/lazy-load.md` | Lazy loading content on scroll/visibility |
-| Infinite Scroll | `examples/infinite-scroll.md` | Endless scrolling pagination |
-| Active Search | `examples/active-search.md` | Live search as you type |
-| Inline Validation | `examples/inline-validation.md` | Real-time form field validation |
-| Bulk Update | `examples/bulk-update.md` | Update multiple items at once |
-| Update Other Content | `examples/update-other-content.md` | Out-of-band swaps to update related content |
-
-### UI Patterns
-
-| Example | File | Description |
-|---------|------|-------------|
-| Progress Bar | `examples/progress-bar.md` | Progress indicators for long operations |
-| Dialogs | `examples/dialogs.md` | Modal dialog patterns |
-| Modal (Bootstrap) | `examples/modal-bootstrap.md` | Bootstrap modal integration |
-| Modal (UIkit) | `examples/modal-uikit.md` | UIkit modal integration |
-| Modal (Custom) | `examples/modal-custom.md` | Custom modal implementation |
-| Tabs (HATEOAS) | `examples/tabs-hateoas.md` | Tab navigation with hypermedia |
-| Tabs (JavaScript) | `examples/tabs-javascript.md` | Tab navigation with JavaScript |
-| Sortable | `examples/sortable.md` | Drag and drop sorting |
-| Animations | `examples/animations.md` | CSS transitions and animations |
-| Confirm | `examples/confirm.md` | Confirmation dialogs |
-
-### Advanced Patterns
-
-| Example | File | Description |
-|---------|------|-------------|
-| File Upload | `examples/file-upload.md` | File upload with progress |
-| File Upload Input | `examples/file-upload-input.md` | Styled file input |
-| Async Auth | `examples/async-auth.md` | Asynchronous authentication patterns |
-| Keyboard Shortcuts | `examples/keyboard-shortcuts.md` | Keyboard navigation |
-| Value Select | `examples/value-select.md` | Cascading select boxes |
-| Web Components | `examples/web-components.md` | Integration with web components |
-| Reset User Input | `examples/reset-user-input.md` | Resetting form state |
+- **10 Tips For Building SSR/HDA applications** `htmx-docs:essays/10-tips-for-SSR-HDA-apps.md` - Provides practical advice for building server-rendered and hypermedia-driven applications, from server-side factoring and endpoint design to scripting and pragmatic use of interactive islands.
+- **A Customized Confirmation UI** `htmx-docs:examples/confirm.md` - Explains replacing the browser's default confirmation dialog with SweetAlert2, using either a custom event or the htmx:confirm event. The examples show how to prevent a request until confirmation and then issue it programmatically.
+- **Active Search** `htmx-docs:examples/active-search.md` - Demonstrates live contact search that submits as the user types, with debouncing, Enter and initial-load triggers, and an in-flight indicator.
+- **Async Authentication** `htmx-docs:examples/async-auth.md` - Shows how to delay htmx requests until an asynchronous authentication promise supplies a token, then attach that token to outgoing requests. It uses htmx:confirm to gate requests and htmx:configRequest to set a header.
+- **Bulk Update** `htmx-docs:examples/bulk-update.md` - Demonstrates submitting checked table rows together to activate or deactivate users, then announcing the result in a toast without re-rendering the table. Covers checkbox-managed state and accessible status messaging.
+- **Cascading Selects** `htmx-docs:examples/value-select.md` - Shows how to populate a model select based on the make chosen in another select. The selected make triggers a request whose returned option elements replace the model choices.
+- **Click to Edit** `htmx-docs:examples/click-to-edit.md` - Demonstrates inline editing of a contact record without refreshing the page. A GET replaces the display with an edit form, and a PUT submits changes and restores the updated display.
+- **Click to Load** `htmx-docs:examples/click-to-load.md` - Demonstrates loading the next page of table rows on demand using a button. The button's row is replaced with results that include a new button for loading the following page.
+- **Custom Modal Dialogs** `htmx-docs:examples/modal-custom.md` - Walks through building a modal from scratch by appending server-provided markup to the body and using CSS animations for its presentation. Hyperscript handles dismissing the dialog after the close animation completes.
+- **Delete Row** `htmx-docs:examples/delete-row.md` - Shows how to delete a table row with an htmx DELETE request and remove it after a timed swap. Includes inherited confirmation and CSS opacity transition for a fade-out effect.
+- **Dialogs** `htmx-docs:examples/dialogs.md` - Demonstrates prompting for user input and requesting confirmation before issuing an htmx request. The prompt value is sent in the HX-Prompt request header and can be returned in the response.
+- **Edit Row** `htmx-docs:examples/edit-row.md` - Demonstrates inline table-row editing with htmx requests, including switching a row into edit mode, cancelling, and saving changes. Uses JavaScript to manage a single active edit and hx-include to submit row fields.
+- **File Upload** `htmx-docs:examples/file-upload.md` - Demonstrates uploading a file asynchronously with multipart form encoding and reporting transfer progress. It presents both a JavaScript event handler and a Hyperscript-based implementation.
+- **Hotwire / Turbo ➡️ htmx Migration Guide** `htmx-docs:migration-guide-hotwire-turbo.md` - Provides htmx equivalents for common Turbo features, including Drive-like navigation, Frames, Streams, and event handling.
+- **Infinite Scroll** `htmx-docs:examples/infinite-scroll.md` - Loads additional table rows automatically as the last row becomes visible, appending each response after its trigger row. Notes using intersect once for scrollable overflow containers instead of revealed.
+- **Inline Validation** `htmx-docs:examples/inline-validation.md` - Shows how to validate an email address asynchronously in a form and replace the input area with valid or error feedback. The example also styles validation states and explains targeting and swapping the field container.
+- **Keyboard Shortcuts** `htmx-docs:examples/keyboard-shortcuts.md` - Demonstrates triggering an htmx request from a global keyboard shortcut as well as from a button click. The keyup event is filtered for a specific key combination and listened for on the body.
+- **Lazy Loading** `htmx-docs:examples/lazy-load.md` - Loads a graph when its container enters the page lifecycle using an htmx load trigger. Shows a loading indicator and a CSS transition for the returned image.
+- **Modal Dialogs in Bootstrap** `htmx-docs:examples/modal-bootstrap.md` - Shows how to load modal content with htmx and use Bootstrap's JavaScript to display it. The example places a modal container in the page and fills it with server-rendered modal markup.
+- **Modal Dialogs with UIKit** `htmx-docs:examples/modal-uikit.md` - Explains loading a UIKit modal dynamically with htmx and triggering its animations with Hyperscript. It also provides an equivalent JavaScript technique for opening and closing the dialog.
+- **Progress Bar** `htmx-docs:examples/progress-bar.md` - Shows how to display a server-managed job's progress using periodic requests and a smoothly transitioning progress bar. It also demonstrates signaling job completion with an HX-Trigger response header and offering a restart action.
+- **Reset user input** `htmx-docs:examples/reset-user-input.md` - Shows how to reset form fields after a successful request using hx-on and the afterRequest event. It also demonstrates resetting a standalone input explicitly with hx-include.
+- **Sortable** `htmx-docs:examples/sortable.md` - Shows how to combine Sortable.js drag-and-drop ordering with htmx, posting item identifiers when a reorder ends. It also demonstrates disabling sorting during submission and re-enabling it after a swap.
+- **Tabs (Using HATEOAS)** `htmx-docs:examples/tabs-hateoas.md` - Shows how to implement tabs by returning markup that represents both the tab content and current application state. The server marks the selected tab, keeping tab selection in hypermedia rather than client-side state.
+- **Tabs (Using JavaScript)** `htmx-docs:examples/tabs-javascript.md` - Demonstrates loading tab panels with htmx while JavaScript updates the selected tab's styling and accessibility state. It contrasts this client-side selection approach with a HATEOAS-based alternative.
+- **View Transitions** `htmx-docs:essays/view-transitions.md` - Shows how CSS animations and the View Transition API can smooth updates in hypermedia applications, with an htmx example using transition-enabled swaps.
+- **Web Security Basics (with htmx)** `htmx-docs:essays/web-security-basics-with-htmx.md` - Gives foundational security guidance for dynamic HTML applications, including trusted routes, auto-escaping templates, safe handling of user content, and cookie protections.
+- **htmx 1.x → htmx 2.x Migration Guide** `htmx-docs:migration-guide-htmx-1.md` - Lists compatibility changes and upgrade actions for moving from htmx 1.x to 2.x, including extensions, defaults, event attributes, and API updates.
 
 ---
 
-## Essays & Concepts
-
-### Hypermedia & Architecture
-
-| Essay | File | Description |
-|-------|------|-------------|
-| Hypermedia-Driven Applications | `essays/hypermedia-driven-applications.md` | Core philosophy of HDA |
-| HATEOAS | `essays/hateoas.md` | Hypertext As The Engine Of Application State |
-| Hypermedia APIs vs Data APIs | `essays/hypermedia-apis-vs-data-apis.md` | When to use each approach |
-| Does Hypermedia Scale? | `essays/does-hypermedia-scale.md` | Scalability considerations |
-| When to Use Hypermedia | `essays/when-to-use-hypermedia.md` | Decision framework |
-| Hypermedia Clients | `essays/hypermedia-clients.md` | Building hypermedia-aware clients |
-| Splitting Your APIs | `essays/splitting-your-apis.md` | API design strategies |
-
-### REST & Web Architecture
-
-| Essay | File | Description |
-|-------|------|-------------|
-| REST Explained | `essays/rest-explained.md` | What REST actually means |
-| How Did REST Come to Mean the Opposite of REST? | `essays/how-did-rest-come-to-mean-the-opposite-of-rest.md` | Historical perspective |
-| REST Copypasta | `essays/rest-copypasta.md` | Common REST misconceptions |
-| MVC | `essays/mvc.md` | Model-View-Controller in hypermedia |
-
-### Development Philosophy
-
-| Essay | File | Description |
-|-------|------|-------------|
-| Locality of Behaviour | `essays/locality-of-behaviour.md` | LoB principle - behavior near the element |
-| Complexity Budget | `essays/complexity-budget.md` | Managing application complexity |
-| SPA Alternative | `essays/spa-alternative.md` | htmx as SPA alternative |
-| Is htmx Another JavaScript Framework? | `essays/is-htmx-another-javascript-framework.md` | Positioning and philosophy |
-| No Build Step | `essays/no-build-step.md` | Benefits of build-free development |
-| Hypermedia-Friendly Scripting | `essays/hypermedia-friendly-scripting.md` | JavaScript that works with hypermedia |
-| Two Approaches to Decoupling | `essays/two-approaches-to-decoupling.md` | Architectural patterns |
-
-### Comparisons & Migrations
-
-| Essay | File | Description |
-|-------|------|-------------|
-| A Real-World React to htmx Port | `essays/a-real-world-react-to-htmx-port.md` | Case study |
-| Another Real-World React to htmx Port | `essays/another-real-world-react-to-htmx-port.md` | Second case study |
-| A Real-World Next.js to htmx Port | `essays/a-real-world-nextjs-to-htmx-port.md` | Next.js migration |
-| A Real-World WASM to htmx Port | `essays/a-real-world-wasm-to-htmx-port.md` | WebAssembly migration |
-| Why Gumroad Didn't Choose htmx | `essays/why-gumroad-didnt-choose-htmx.md` | When htmx isn't the right choice |
-| Alternatives | `essays/alternatives.md` | Other hypermedia libraries |
-| htmx Sucks | `essays/htmx-sucks.md` | Honest critique and limitations |
-
-### Best Practices
-
-| Essay | File | Description |
-|-------|------|-------------|
-| 10 Tips for SSR/HDA Apps | `essays/10-tips-for-SSR-HDA-apps.md` | Server-side rendering tips |
-| Web Security Basics with htmx | `essays/web-security-basics-with-htmx.md` | Security considerations |
-| Template Fragments | `essays/template-fragments.md` | Server-side templating patterns |
-| View Transitions | `essays/view-transitions.md` | CSS View Transitions API |
-| Web Components Work Great | `essays/webcomponents-work-great.md` | Web component integration |
-| Vendoring | `essays/vendoring.md` | Dependency management |
-
----
-
-## Migration Guides
-
-| Guide | File | Description |
-|-------|------|-------------|
-| htmx 1.x to 2.x | `migration-guide-htmx-1.md` | Upgrading from htmx 1.x |
-| Intercooler.js | `migration-guide-intercooler.md` | Migrating from Intercooler.js (htmx predecessor) |
-| Hotwire Turbo | `migration-guide-hotwire-turbo.md` | Migrating from Hotwire Turbo |
-
----
-
-## CSS Classes
-
-| Class | Description |
-|-------|-------------|
-| `htmx-added` | Applied to new content before swap, removed after settle |
-| `htmx-indicator` | Toggles visible (opacity:1) when htmx-request is present |
-| `htmx-request` | Applied during ongoing request |
-| `htmx-settling` | Applied after swap, removed after settle |
-| `htmx-swapping` | Applied before swap, removed after swap |
-
----
-
-## Configuration Options
-
-Configuration via `htmx.config` object or `meta` tag:
-
-| Option | Default | Description |
-|--------|---------|-------------|
-| `historyEnabled` | `true` | Enable history support |
-| `historyCacheSize` | `10` | Number of pages to cache |
-| `refreshOnHistoryMiss` | `false` | Full refresh on history cache miss |
-| `defaultSwapStyle` | `innerHTML` | Default swap strategy |
-| `defaultSwapDelay` | `0` | Default delay before swap |
-| `defaultSettleDelay` | `20` | Default delay before settle |
-| `includeIndicatorStyles` | `true` | Include default indicator styles |
-| `indicatorClass` | `htmx-indicator` | Class for indicators |
-| `requestClass` | `htmx-request` | Class during requests |
-| `addedClass` | `htmx-added` | Class for added content |
-| `settlingClass` | `htmx-settling` | Class during settling |
-| `swappingClass` | `htmx-swapping` | Class during swapping |
-| `allowEval` | `true` | Allow eval for hx-on and hx-vals |
-| `allowScriptTags` | `true` | Allow script tags in swapped content |
-| `inlineScriptNonce` | `''` | Nonce for inline scripts |
-| `useTemplateFragments` | `false` | Use template fragments for swap |
-| `wsReconnectDelay` | `full-jitter` | WebSocket reconnection strategy |
-| `disableSelector` | `[hx-disable], [data-hx-disable]` | Selector for disabled elements |
-| `scrollBehavior` | `instant` | Scroll behavior (instant, smooth, auto) |
-| `defaultFocusScroll` | `false` | Scroll to focused element |
-| `getCacheBusterParam` | `false` | Add cache buster to GET requests |
-| `globalViewTransitions` | `false` | Use View Transitions API globally |
-| `methodsThatUseUrlParams` | `["get", "delete"]` | Methods that encode params in URL |
-| `selfRequestsOnly` | `true` | Only allow same-origin requests |
-| `ignoreTitle` | `false` | Ignore title tags in responses |
-| `scrollIntoViewOnBoost` | `true` | Scroll into view on boost |
-| `triggerSpecsCache` | `null` | Cache for trigger specs |
-| `responseHandling` | `[...]` | Response status handling config |
-| `allowNestedOobSwaps` | `true` | Allow nested OOB swaps |
-
----
-
-## File Structure
-
-```
-www/content/
-├── docs.md                 # Main documentation (93KB)
-├── api.md                  # JavaScript API
-├── events.md               # Events reference
-├── reference.md            # Quick reference
-├── QUIRKS.md               # Library quirks
-├── server-examples.md      # Backend examples
-├── migration-guide-*.md    # Migration guides
-├── attributes/             # 35 attribute docs
-│   ├── hx-get.md
-│   ├── hx-post.md
-│   ├── hx-trigger.md
-│   └── ...
-├── headers/                # 7 header docs
-│   ├── hx-location.md
-│   ├── hx-trigger.md
-│   └── ...
-├── extensions/             # 9 extension docs
-│   ├── sse.md
-│   ├── ws.md
-│   ├── idiomorph.md
-│   └── ...
-├── examples/               # 30+ examples
-│   ├── active-search.md
-│   ├── infinite-scroll.md
-│   └── ...
-├── essays/                 # 40+ essays
-│   ├── hypermedia-driven-applications.md
-│   ├── locality-of-behaviour.md
-│   └── ...
-└── posts/                  # Release notes
-```
-
----
-
-*Index built from bigskysoftware/htmx @ 749d5f2f4ca34acb36a16a40a3565c5e2eb3e6b5*
+*Rendered from index.yaml at 2026-12-16T09:58:17Z*
