@@ -19,7 +19,7 @@ sources:
     repo_url: https://github.com/bigskysoftware/htmx
     branch: master
     docs_root: www/content
-    last_commit_sha: 749d5f2
+    last_commit_sha: 749d5f2f4ca34acb36a16a40a3565c5e2eb3e6b5
     last_indexed_at: "2026-01-10T00:00:00Z"
     repo_owner: bigskysoftware
     repo_name: htmx
