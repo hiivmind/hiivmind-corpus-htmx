@@ -1,0 +1,4820 @@
+meta:
+  generated_at: "2026-12-16T09:58:17Z"
+  entry_count: 115
+entries:
+  - id: htmx-docs:docs.md
+    source: htmx-docs
+    path: docs.md
+    title: Documentation
+    summary: Explains htmx fundamentals and how to install and use it for AJAX requests, triggers, targets, swaps, parameters, history, events, validation, security, extensions, and configuration.
+    tags:
+      - overview
+      - getting-started
+      - ajax
+      - configuration
+    keywords:
+      - htmx
+      - hx-get
+      - hx-post
+      - hx-trigger
+      - hx-target
+      - hx-swap
+      - hx-boost
+      - htmx.config
+    concepts: []
+    category: navigation
+    content_type: markdown
+    size: large
+    grep_hint: grep -n "^## " FILE
+    headings:
+      - anchor: htmx-in-a-nutshell-introduction
+        title: htmx in a Nutshell {#introduction}
+      - anchor: 1-x-to-2-x-migration-guide
+        title: 1.x to 2.x Migration Guide
+      - anchor: installing
+        title: Installing
+      - anchor: via-a-cdn-e-g-jsdelivr
+        title: Via A CDN (e.g. jsDelivr)
+      - anchor: download-a-copy
+        title: Download a copy
+      - anchor: npm
+        title: npm
+      - anchor: webpack
+        title: Webpack
+      - anchor: ajax
+        title: AJAX
+      - anchor: triggering-requests-triggers
+        title: Triggering Requests {#triggers}
+      - anchor: trigger-modifiers
+        title: Trigger Modifiers
+      - anchor: trigger-filters
+        title: Trigger Filters
+      - anchor: special-events
+        title: Special Events
+      - anchor: polling
+        title: Polling
+      - anchor: load-polling-load-polling
+        title: Load Polling {#load_polling}
+      - anchor: request-indicators-indicators
+        title: Request Indicators {#indicators}
+      - anchor: targets
+        title: Targets
+      - anchor: extended-css-selectors-extended-css-selectors
+        title: Extended CSS Selectors {#extended-css-selectors}
+      - anchor: swapping-swapping
+        title: Swapping {#swapping}
+      - anchor: morph-swaps-morphing
+        title: Morph Swaps {#morphing}
+      - anchor: view-transitions-view-transitions
+        title: View Transitions {#view-transitions}
+      - anchor: swap-options
+        title: Swap Options
+      - anchor: synchronization-synchronization
+        title: Synchronization {#synchronization}
+      - anchor: css-transitions-css-transitions
+        title: CSS Transitions {#css_transitions}
+      - anchor: details
+        title: Details
+      - anchor: out-of-band-swaps-oob-swaps
+        title: Out of Band Swaps {#oob_swaps}
+      - anchor: troublesome-tables
+        title: Troublesome Tables
+      - anchor: selecting-content-to-swap
+        title: Selecting Content To Swap
+      - anchor: preserving-content-during-a-swap
+        title: Preserving Content During A Swap
+      - anchor: parameters
+        title: Parameters
+      - anchor: file-upload-files
+        title: File Upload {#files}
+      - anchor: extra-values
+        title: Extra Values
+      - anchor: confirming-requests-confirming
+        title: Confirming Requests {#confirming}
+      - anchor: confirming-requests-using-events
+        title: Confirming Requests Using Events
+      - anchor: attribute-inheritance-inheritance
+        title: Attribute Inheritance {#inheritance}
+      - anchor: boosting
+        title: Boosting
+      - anchor: progressive-enhancement-progressive-enhancement
+        title: Progressive Enhancement {#progressive_enhancement}
+      - anchor: web-sockets-sse-websockets-and-sse
+        title: Web Sockets & SSE {#websockets-and-sse}
+      - anchor: history-support-history
+        title: History Support {#history}
+      - anchor: specifying-history-snapshot-element
+        title: Specifying History Snapshot Element
+      - anchor: undoing-dom-mutations-by-3rd-party-libraries
+        title: Undoing DOM Mutations By 3rd Party Libraries
+      - anchor: disabling-history-snapshots
+        title: Disabling History Snapshots
+      - anchor: requests-amp-responses-requests
+        title: Requests &amp; Responses {#requests}
+      - anchor: configuring-response-handling-response-handling
+        title: Configuring Response Handling {#response-handling}
+      - anchor: configuring-response-handling-examples-response-handling-examples
+        title: Configuring Response Handling Examples {#response-handling-examples}
+      - anchor: cors
+        title: CORS
+      - anchor: request-headers
+        title: Request Headers
+      - anchor: response-headers
+        title: Response Headers
+      - anchor: request-order-of-operations-request-operations
+        title: Request Order of Operations {#request-operations}
+      - anchor: validation
+        title: Validation
+      - anchor: validation-example
+        title: Validation Example
+      - anchor: animations
+        title: Animations
+      - anchor: extensions
+        title: Extensions
+      - anchor: core-extensions
+        title: Core Extensions
+      - anchor: installing-extensions
+        title: Installing Extensions
+      - anchor: enabling-extensions
+        title: Enabling Extensions
+      - anchor: creating-extensions
+        title: Creating Extensions
+      - anchor: events-logging-events
+        title: Events & Logging {#events}
+      - anchor: initialize-a-3rd-party-library-with-events-init-3rd-party-with-events
+        title: Initialize A 3rd Party Library With Events {#init_3rd_party_with_events}
+      - anchor: configure-a-request-with-events-config-request-with-events
+        title: Configure a Request With Events {#config_request_with_events}
+      - anchor: modifying-swapping-behavior-with-events-modifying-swapping-behavior-with-events
+        title: Modifying Swapping Behavior With Events {#modifying_swapping_behavior_with_events}
+      - anchor: event-naming-event-naming
+        title: Event Naming {#event_naming}
+      - anchor: logging
+        title: Logging
+      - anchor: debugging
+        title: Debugging
+      - anchor: creating-demos
+        title: Creating Demos
+      - anchor: demo-example
+        title: Demo Example
+      - anchor: scripting-scripting
+        title: Scripting {#scripting}
+      - anchor: a-name-hx-on-a-the-hx-on-attributes-hx-on
+        title: <a name="hx-on"></a>[The `hx-on*` Attributes](#hx-on)
+      - anchor: 3rd-party-javascript-3rd-party
+        title: 3rd Party Javascript {#3rd-party}
+      - anchor: web-components-web-components
+        title: Web Components {#web-components}
+      - anchor: caching
+        title: Caching
+      - anchor: security
+        title: Security
+      - anchor: rule-1-escape-all-user-content
+        title: 'Rule 1: Escape All User Content'
+      - anchor: htmx-security-tools
+        title: htmx Security Tools
+      - anchor: hx-disable
+        title: '`hx-disable`'
+      - anchor: hx-history
+        title: '`hx-history`'
+      - anchor: configuration-options
+        title: Configuration Options
+      - anchor: events
+        title: Events
+      - anchor: csp-options
+        title: CSP Options
+      - anchor: csrf-prevention
+        title: CSRF Prevention
+      - anchor: configuring-htmx-config
+        title: Configuring htmx {#config}
+      - anchor: conclusion
+        title: Conclusion
+    links_to: []
+    links_from: []
+    frontmatter: {}
+    stale: false
+    stale_since: null
+    last_indexed: "2026-12-16T09:58:17Z"
+  - id: htmx-docs:reference.md
+    source: htmx-docs
+    path: reference.md
+    title: Reference
+    summary: Catalogs htmx attributes, CSS classes, request and response headers, events, JavaScript API methods, and configuration options.
+    tags:
+      - reference
+      - attributes
+      - events
+      - api
+    keywords:
+      - hx-get
+      - hx-swap
+      - HX-Request
+      - htmx:beforeSwap
+      - htmx.ajax
+      - htmx.config
+    concepts: []
+    category: reference
+    content_type: markdown
+    size: standard
+    grep_hint: null
+    headings:
+      - anchor: contents
+        title: Contents
+      - anchor: core-attribute-reference-attributes
+        title: Core Attribute Reference {#attributes}
+      - anchor: additional-attribute-reference-attributes-additional
+        title: Additional Attribute Reference {#attributes-additional}
+      - anchor: css-class-reference-classes
+        title: CSS Class Reference {#classes}
+      - anchor: http-header-reference-headers
+        title: HTTP Header Reference {#headers}
+      - anchor: request-headers-reference-request-headers
+        title: Request Headers Reference {#request_headers}
+      - anchor: response-headers-reference-response-headers
+        title: Response Headers Reference {#response_headers}
+      - anchor: event-reference-events
+        title: Event Reference {#events}
+      - anchor: javascript-api-reference-api
+        title: JavaScript API Reference {#api}
+      - anchor: configuration-reference-config
+        title: Configuration Reference {#config}
+    links_to: []
+    links_from: []
+    frontmatter: {}
+    stale: false
+    stale_since: null
+    last_indexed: "2026-12-16T09:58:17Z"
+  - id: htmx-docs:api.md
+    source: htmx-docs
+    path: api.md
+    title: Javascript API
+    summary: Describes the htmx JavaScript API for making requests, configuring behavior, managing events, and manipulating DOM content and classes.
+    tags:
+      - api
+      - javascript
+      - events
+      - dom
+    keywords:
+      - htmx.ajax
+      - htmx.config
+      - htmx.on
+      - htmx.process
+      - htmx.swap
+      - htmx.trigger
+    concepts: []
+    category: api
+    content_type: markdown
+    size: standard
+    grep_hint: null
+    headings:
+      - anchor: method-htmx-addclass-addclass
+        title: Method - `htmx.addClass()` {#addClass}
+      - anchor: parameters
+        title: Parameters
+      - anchor: example
+        title: Example
+      - anchor: method-htmx-ajax-ajax
+        title: Method - `htmx.ajax()` {#ajax}
+      - anchor: parameters
+        title: Parameters
+      - anchor: example
+        title: Example
+      - anchor: method-htmx-closest-closest
+        title: Method - `htmx.closest()` {#closest}
+      - anchor: parameters
+        title: Parameters
+      - anchor: example
+        title: Example
+      - anchor: property-htmx-config-config
+        title: Property - `htmx.config` {#config}
+      - anchor: properties
+        title: Properties
+      - anchor: example
+        title: Example
+      - anchor: property-htmx-createeventsource-createeventsource
+        title: Property - `htmx.createEventSource` {#createEventSource}
+      - anchor: value
+        title: Value
+      - anchor: example
+        title: Example
+      - anchor: property-htmx-createwebsocket-createwebsocket
+        title: Property - `htmx.createWebSocket` {#createWebSocket}
+      - anchor: value
+        title: Value
+      - anchor: example
+        title: Example
+      - anchor: method-htmx-defineextension-defineextension
+        title: Method - `htmx.defineExtension()` {#defineExtension}
+      - anchor: parameters
+        title: Parameters
+      - anchor: example
+        title: Example
+      - anchor: method-htmx-find-find
+        title: Method - `htmx.find()` {#find}
+      - anchor: parameters
+        title: Parameters
+      - anchor: example
+        title: Example
+      - anchor: method-htmx-findall-findall
+        title: Method - `htmx.findAll()` {#findAll}
+      - anchor: parameters
+        title: Parameters
+      - anchor: example
+        title: Example
+      - anchor: method-htmx-logall-logall
+        title: Method - `htmx.logAll()` {#logAll}
+      - anchor: example
+        title: Example
+      - anchor: method-htmx-lognone-lognone
+        title: Method - `htmx.logNone()` {#logNone}
+      - anchor: example
+        title: Example
+      - anchor: property-htmx-logger-logger
+        title: Property - `htmx.logger` {#logger}
+      - anchor: value
+        title: Value
+      - anchor: example
+        title: Example
+      - anchor: method-htmx-off-off
+        title: Method - `htmx.off()` {#off}
+      - anchor: parameters
+        title: Parameters
+      - anchor: example
+        title: Example
+      - anchor: method-htmx-on-on
+        title: Method - `htmx.on()` {#on}
+      - anchor: parameters
+        title: Parameters
+      - anchor: example
+        title: Example
+      - anchor: method-htmx-onload-onload
+        title: Method - `htmx.onLoad()` {#onLoad}
+      - anchor: parameters
+        title: Parameters
+      - anchor: example
+        title: Example
+      - anchor: method-htmx-parseinterval-parseinterval
+        title: Method - `htmx.parseInterval()` {#parseInterval}
+      - anchor: parameters
+        title: Parameters
+      - anchor: example
+        title: Example
+      - anchor: method-htmx-process-process
+        title: Method - `htmx.process()` {#process}
+      - anchor: parameters
+        title: Parameters
+      - anchor: example
+        title: Example
+      - anchor: method-htmx-remove-remove
+        title: Method - `htmx.remove()` {#remove}
+      - anchor: parameters
+        title: Parameters
+      - anchor: example
+        title: Example
+      - anchor: method-htmx-removeclass-removeclass
+        title: Method - `htmx.removeClass()` {#removeClass}
+      - anchor: parameters
+        title: Parameters
+      - anchor: example
+        title: Example
+      - anchor: method-htmx-removeextension-removeextension
+        title: Method - `htmx.removeExtension()` {#removeExtension}
+      - anchor: parameters
+        title: Parameters
+      - anchor: example
+        title: Example
+      - anchor: method-htmx-swap-swap
+        title: Method - `htmx.swap()` {#swap}
+      - anchor: parameters
+        title: Parameters
+      - anchor: example
+        title: Example
+      - anchor: method-htmx-takeclass-takeclass
+        title: Method - `htmx.takeClass()` {#takeClass}
+      - anchor: parameters
+        title: Parameters
+      - anchor: example
+        title: Example
+      - anchor: method-htmx-toggleclass-toggleclass
+        title: Method - `htmx.toggleClass()` {#toggleClass}
+      - anchor: parameters
+        title: Parameters
+      - anchor: example
+        title: Example
+      - anchor: method-htmx-trigger-trigger
+        title: Method - `htmx.trigger()` {#trigger}
+      - anchor: parameters
+        title: Parameters
+      - anchor: example
+        title: Example
+      - anchor: method-htmx-values-values
+        title: Method - `htmx.values()` {#values}
+      - anchor: parameters
+        title: Parameters
+      - anchor: example
+        title: Example
+    links_to: []
+    links_from: []
+    frontmatter: {}
+    stale: false
+    stale_since: null
+    last_indexed: "2026-12-16T09:58:17Z"
+  - id: htmx-docs:events.md
+    source: htmx-docs
+    path: events.md
+    title: Events
+    summary: Documents htmx lifecycle, request, history, swapping, validation, and error events, including event details and ways to customize behavior.
+    tags:
+      - reference
+      - events
+      - javascript
+      - requests
+    keywords:
+      - htmx:beforeRequest
+      - htmx:beforeSwap
+      - htmx:configRequest
+      - htmx:confirm
+      - htmx:afterSwap
+      - htmx:validation:failed
+    concepts: []
+    category: reference
+    content_type: markdown
+    size: standard
+    grep_hint: null
+    headings:
+      - anchor: event-htmx-abort-htmx-abort
+        title: Event - `htmx:abort` {#htmx:abort}
+      - anchor: event-htmx-afteronload-htmx-afteronload
+        title: Event - `htmx:afterOnLoad` {#htmx:afterOnLoad}
+      - anchor: details
+        title: Details
+      - anchor: event-htmx-afterprocessnode-htmx-afterprocessnode
+        title: Event - `htmx:afterProcessNode` {#htmx:afterProcessNode}
+      - anchor: details
+        title: Details
+      - anchor: event-htmx-afterrequest-htmx-afterrequest
+        title: Event - `htmx:afterRequest` {#htmx:afterRequest}
+      - anchor: details
+        title: Details
+      - anchor: event-htmx-aftersettle-htmx-aftersettle
+        title: Event - `htmx:afterSettle` {#htmx:afterSettle}
+      - anchor: details
+        title: Details
+      - anchor: event-htmx-afterswap-htmx-afterswap
+        title: Event - `htmx:afterSwap` {#htmx:afterSwap}
+      - anchor: details
+        title: Details
+      - anchor: event-htmx-beforecleanupelement-htmx-beforecleanupelement
+        title: Event - `htmx:beforeCleanupElement` {#htmx:beforeCleanupElement}
+      - anchor: details
+        title: Details
+      - anchor: event-htmx-beforeonload-htmx-beforeonload
+        title: Event - `htmx:beforeOnLoad` {#htmx:beforeOnLoad}
+      - anchor: details
+        title: Details
+      - anchor: event-htmx-beforeprocessnode-htmx-beforeprocessnode
+        title: Event - `htmx:beforeProcessNode` {#htmx:beforeProcessNode}
+      - anchor: details
+        title: Details
+      - anchor: event-htmx-beforerequest-htmx-beforerequest
+        title: Event - `htmx:beforeRequest` {#htmx:beforeRequest}
+      - anchor: details
+        title: Details
+      - anchor: event-htmx-beforesend-htmx-beforesend
+        title: Event - `htmx:beforeSend` {#htmx:beforeSend}
+      - anchor: details
+        title: Details
+      - anchor: event-htmx-beforeswap-htmx-beforeswap
+        title: Event - `htmx:beforeSwap` {#htmx:beforeSwap}
+      - anchor: details
+        title: Details
+      - anchor: event-htmx-beforetransition-htmx-beforetransition
+        title: Event - `htmx:beforeTransition` {#htmx:beforeTransition}
+      - anchor: details
+        title: Details
+      - anchor: event-htmx-configrequest-htmx-configrequest
+        title: Event - `htmx:configRequest` {#htmx:configRequest}
+      - anchor: details
+        title: Details
+      - anchor: event-htmx-confirm-htmx-confirm
+        title: Event - `htmx:confirm` {#htmx:confirm}
+      - anchor: details
+        title: Details
+      - anchor: event-htmx-historycacheerror-htmx-historycacheerror
+        title: Event - `htmx:historyCacheError` {#htmx:historyCacheError}
+      - anchor: details
+        title: Details
+      - anchor: event-htmx-historycachehit-htmx-historycachehit
+        title: Event - `htmx:historyCacheHit` {#htmx:historyCacheHit}
+      - anchor: details
+        title: Details
+      - anchor: event-htmx-historycachemiss-htmx-historycachemiss
+        title: Event - `htmx:historyCacheMiss` {#htmx:historyCacheMiss}
+      - anchor: details
+        title: Details
+      - anchor: event-htmx-historycachemissloaderror-htmx-historycachemissloaderror
+        title: Event - `htmx:historyCacheMissLoadError` {#htmx:historyCacheMissLoadError}
+      - anchor: details
+        title: Details
+      - anchor: event-htmx-historycachemissload-htmx-historycachemissload
+        title: Event - `htmx:historyCacheMissLoad` {#htmx:historyCacheMissLoad}
+      - anchor: details
+        title: Details
+      - anchor: event-htmx-historyrestore-htmx-historyrestore
+        title: Event - `htmx:historyRestore` {#htmx:historyRestore}
+      - anchor: details
+        title: Details
+      - anchor: event-htmx-beforehistorysave-htmx-beforehistorysave
+        title: Event - `htmx:beforeHistorySave` {#htmx:beforeHistorySave}
+      - anchor: details
+        title: Details
+      - anchor: event-htmx-load-htmx-load
+        title: Event - `htmx:load` {#htmx:load}
+      - anchor: details
+        title: Details
+      - anchor: event-htmx-nossesourceerror-htmx-nossesourceerror
+        title: Event - `htmx:noSSESourceError` {#htmx:noSSESourceError}
+      - anchor: details
+        title: Details
+      - anchor: event-htmx-oobafterswap-htmx-oobafterswap
+        title: Event - `htmx:oobAfterSwap` {#htmx:oobAfterSwap}
+      - anchor: details
+        title: Details
+      - anchor: event-htmx-oobbeforeswap-htmx-oobbeforeswap
+        title: Event - `htmx:oobBeforeSwap` {#htmx:oobBeforeSwap}
+      - anchor: details
+        title: Details
+      - anchor: event-htmx-ooberrornotarget-htmx-ooberrornotarget
+        title: Event - `htmx:oobErrorNoTarget` {#htmx:oobErrorNoTarget}
+      - anchor: details
+        title: Details
+      - anchor: event-htmx-onloaderror-htmx-onloaderror
+        title: Event - `htmx:onLoadError` {#htmx:onLoadError}
+      - anchor: details
+        title: Details
+      - anchor: event-htmx-prompt-htmx-prompt
+        title: Event - `htmx:prompt` {#htmx:prompt}
+      - anchor: details
+        title: Details
+      - anchor: event-htmx-beforehistoryupdate-htmx-beforehistoryupdate
+        title: Event - `htmx:beforeHistoryUpdate` {#htmx:beforeHistoryUpdate}
+      - anchor: details
+        title: Details
+      - anchor: event-htmx-pushedintohistory-htmx-pushedintohistory
+        title: Event - `htmx:pushedIntoHistory` {#htmx:pushedIntoHistory}
+      - anchor: details
+        title: Details
+      - anchor: event-htmx-replacedinhistory-htmx-replacedinhistory
+        title: Event - `htmx:replacedInHistory` {#htmx:replacedInHistory}
+      - anchor: details
+        title: Details
+      - anchor: event-htmx-responseerror-htmx-responseerror
+        title: Event - `htmx:responseError` {#htmx:responseError}
+      - anchor: details
+        title: Details
+      - anchor: event-htmx-sendabort-htmx-sendabort
+        title: Event - `htmx:sendAbort` {#htmx:sendAbort}
+      - anchor: details
+        title: Details
+      - anchor: event-htmx-senderror-htmx-senderror
+        title: Event - `htmx:sendError` {#htmx:sendError}
+      - anchor: details
+        title: Details
+      - anchor: event-htmx-sseerror-htmx-sseerror
+        title: Event - `htmx:sseError` {#htmx:sseError}
+      - anchor: details
+        title: Details
+      - anchor: event-htmx-swaperror-htmx-swaperror
+        title: Event - `htmx:swapError` {#htmx:swapError}
+      - anchor: details
+        title: Details
+      - anchor: event-htmx-targeterror-htmx-targeterror
+        title: Event - `htmx:targetError` {#htmx:targetError}
+      - anchor: details
+        title: Details
+      - anchor: event-htmx-timeout-htmx-timeout
+        title: Event - `htmx:timeout` {#htmx:timeout}
+      - anchor: details
+        title: Details
+      - anchor: event-htmx-trigger-htmx-trigger
+        title: Event - `htmx:trigger` {#htmx:trigger}
+      - anchor: details
+        title: Details
+      - anchor: event-htmx-validateurl-htmx-validateurl
+        title: Event - `htmx:validateUrl` {#htmx:validateUrl}
+      - anchor: details
+        title: Details
+      - anchor: event-htmx-validation-validate-htmx-validation-validate
+        title: Event - `htmx:validation:validate` {#htmx:validation:validate}
+      - anchor: details
+        title: Details
+      - anchor: event-htmx-validation-failed-htmx-validation-failed
+        title: Event - `htmx:validation:failed` {#htmx:validation:failed}
+      - anchor: details
+        title: Details
+      - anchor: event-htmx-validation-halted-htmx-validation-halted
+        title: Event - `htmx:validation:halted` {#htmx:validation:halted}
+      - anchor: details
+        title: Details
+      - anchor: event-htmx-xhr-abort-htmx-xhr-abort
+        title: Event - `htmx:xhr:abort` {#htmx:xhr:abort}
+      - anchor: details
+        title: Details
+      - anchor: event-htmx-xhr-loadstart-htmx-xhr-loadstart
+        title: Event - `htmx:xhr:loadstart` {#htmx:xhr:loadstart}
+      - anchor: details
+        title: Details
+      - anchor: event-htmx-xhr-loadend-htmx-xhr-loadend
+        title: Event - `htmx:xhr:loadend` {#htmx:xhr:loadend}
+      - anchor: details
+        title: Details
+      - anchor: event-htmx-xhr-progress-htmx-xhr-progress
+        title: Event - `htmx:xhr:progress` {#htmx:xhr:progress}
+      - anchor: details
+        title: Details
+    links_to: []
+    links_from: []
+    frontmatter: {}
+    stale: false
+    stale_since: null
+    last_indexed: "2026-12-16T09:58:17Z"
+  - id: htmx-docs:QUIRKS.md
+    source: htmx-docs
+    path: QUIRKS.md
+    title: htmx quirks
+    summary: Highlights behavior and caveats that can surprise htmx users, including inheritance, swap defaults, response handling, request parameters, history, boosting, and asynchronous loading.
+    tags:
+      - guide
+      - quirks
+      - configuration
+      - behavior
+    keywords:
+      - innerHTML
+      - outerHTML
+      - responseHandling
+      - hx-boost
+      - historyCacheSize
+      - disableInheritance
+    concepts: []
+    category: guide
+    content_type: markdown
+    size: standard
+    grep_hint: null
+    headings:
+      - anchor: attribute-inheritance
+        title: Attribute Inheritance
+      - anchor: the-default-swap-strategy-is-innerhtml
+        title: The Default Swap Strategy is `innerHTML`
+      - anchor: targeting-the-body-always-performs-an-innerhtml-swap
+        title: Targeting the `body` Always Performs an innerHTML Swap
+      - anchor: by-default-4xx-5xx-responses-do-not-swap
+        title: By Default `4xx` & `5xx` Responses Do Not Swap
+      - anchor: get-requests-on-non-form-elements-do-not-include-form-values-by-default
+        title: '`GET` Requests on Non-Form Elements Do Not Include Form Values by Default'
+      - anchor: history-can-be-tricky
+        title: History Can Be Tricky
+      - anchor: some-people-don-t-like-hx-boost
+        title: Some People Don't Like `hx-boost`
+      - anchor: loading-htmx-asynchronously-is-unreliable
+        title: Loading htmx asynchronously is unreliable
+      - anchor: the-javascript-api-is-not-a-focus
+        title: The JavaScript API Is Not A Focus
+    links_to: []
+    links_from: []
+    frontmatter: {}
+    stale: false
+    stale_since: null
+    last_indexed: "2026-12-16T09:58:17Z"
+  - id: htmx-docs:server-examples.md
+    source: htmx-docs
+    path: server-examples.md
+    title: Server-Side Examples
+    summary: Points to community examples and integrations for using htmx with server-side frameworks and languages, including Django, Rails, Spring, Go, and others.
+    tags:
+      - examples
+      - server-side
+      - frameworks
+      - integration
+    keywords:
+      - Django
+      - Flask
+      - Rails
+      - Spring Boot
+      - ASP.NET Core
+      - Phoenix
+    concepts: []
+    category: guide
+    content_type: markdown
+    size: standard
+    grep_hint: null
+    headings:
+      - anchor: general-resources
+        title: General Resources
+      - anchor: julia
+        title: Julia
+      - anchor: javascript
+        title: JavaScript
+      - anchor: node-js
+        title: Node.js
+      - anchor: hapi
+        title: hapi
+      - anchor: python
+        title: Python
+      - anchor: django
+        title: Django
+      - anchor: fastapi
+        title: FastAPI
+      - anchor: flask
+        title: Flask
+      - anchor: lua
+        title: Lua
+      - anchor: py4web
+        title: py4web
+      - anchor: java
+        title: Java
+      - anchor: javalin
+        title: Javalin
+      - anchor: spring-boot
+        title: Spring Boot
+      - anchor: quarkus
+        title: Quarkus
+      - anchor: coldfusion-cfml-a-jvm-language
+        title: ColdFusion (CFML - a JVM Language)
+      - anchor: cfwheels-framework
+        title: CFWheels Framework
+      - anchor: c
+        title: C#
+      - anchor: asp-net-core
+        title: ASP.NET Core
+      - anchor: blazor
+        title: Blazor
+      - anchor: prolog
+        title: Prolog
+      - anchor: lisp
+        title: Lisp
+      - anchor: clojure
+        title: Clojure
+      - anchor: ruby
+        title: Ruby
+      - anchor: rails
+        title: Rails
+      - anchor: sinatra
+        title: Sinatra
+      - anchor: rust
+        title: Rust
+      - anchor: scala
+        title: Scala
+      - anchor: http4s
+        title: http4s
+      - anchor: zio-http
+        title: zio-http
+      - anchor: kotlin
+        title: Kotlin
+      - anchor: ktor
+        title: Ktor
+      - anchor: http4k
+        title: Http4k
+      - anchor: julia
+        title: Julia
+      - anchor: ocaml
+        title: OCaml
+      - anchor: php
+        title: PHP
+      - anchor: codeigniter-4
+        title: CodeIgniter 4
+      - anchor: laravel
+        title: Laravel
+      - anchor: symfony
+        title: Symfony
+      - anchor: elixir
+        title: Elixir
+      - anchor: phoenix
+        title: Phoenix
+      - anchor: bandit-with-plug-application
+        title: Bandit with Plug Application
+      - anchor: f
+        title: F#
+      - anchor: giraffe
+        title: Giraffe
+      - anchor: feliz-viewengine-htmx
+        title: Feliz.ViewEngine.Htmx
+      - anchor: falco-htmx
+        title: Falco.Htmx
+      - anchor: suave-with-feliz
+        title: Suave (with Feliz)
+      - anchor: go
+        title: Go
+      - anchor: templ
+        title: templ
+      - anchor: elem-go
+        title: elem-go
+      - anchor: htmgo
+        title: htmgo
+      - anchor: delphi
+        title: Delphi
+      - anchor: delphimvcframework
+        title: DelphiMVCFramework
+      - anchor: freepascal-with-pas2js
+        title: FreePascal with Pas2JS
+    links_to: []
+    links_from: []
+    frontmatter: {}
+    stale: false
+    stale_since: null
+    last_indexed: "2026-12-16T09:58:17Z"
+  - id: htmx-docs:attributes/hx-get.md
+    source: htmx-docs
+    path: attributes/hx-get.md
+    title: hx-get
+    summary: Explains how to issue a GET request and swap its returned HTML, including controls for target, swap strategy, triggers, parameters, and default behavior.
+    tags:
+      - attribute
+      - http-method
+      - requests
+    keywords:
+      - hx-get
+      - GET
+      - hx-params
+      - hx-target
+      - hx-swap
+      - hx-trigger
+    concepts: []
+    category: reference
+    content_type: markdown
+    size: standard
+    grep_hint: null
+    headings:
+      - anchor: notes
+        title: Notes
+    links_to: []
+    links_from: []
+    frontmatter: {}
+    stale: false
+    stale_since: null
+    last_indexed: "2026-12-16T09:58:17Z"
+  - id: htmx-docs:attributes/hx-post.md
+    source: htmx-docs
+    path: attributes/hx-post.md
+    title: hx-post
+    summary: Explains how to issue a POST request and swap returned HTML, with options for choosing the target, swap strategy, triggers, and submitted data.
+    tags:
+      - attribute
+      - http-method
+      - requests
+    keywords:
+      - hx-post
+      - POST
+      - hx-target
+      - hx-swap
+      - hx-trigger
+      - parameters
+    concepts: []
+    category: reference
+    content_type: markdown
+    size: standard
+    grep_hint: null
+    headings:
+      - anchor: notes
+        title: Notes
+    links_to: []
+    links_from: []
+    frontmatter: {}
+    stale: false
+    stale_since: null
+    last_indexed: "2026-12-16T09:58:17Z"
+  - id: htmx-docs:attributes/hx-put.md
+    source: htmx-docs
+    path: attributes/hx-put.md
+    title: hx-put
+    summary: Explains how to issue a PUT request and swap returned HTML, including controls for the target, swap strategy, triggers, and request parameters.
+    tags:
+      - attribute
+      - http-method
+      - requests
+    keywords:
+      - hx-put
+      - PUT
+      - hx-target
+      - hx-swap
+      - hx-trigger
+      - parameters
+    concepts: []
+    category: reference
+    content_type: markdown
+    size: standard
+    grep_hint: null
+    headings:
+      - anchor: notes
+        title: Notes
+    links_to: []
+    links_from: []
+    frontmatter: {}
+    stale: false
+    stale_since: null
+    last_indexed: "2026-12-16T09:58:17Z"
+  - id: htmx-docs:attributes/hx-patch.md
+    source: htmx-docs
+    path: attributes/hx-patch.md
+    title: hx-patch
+    summary: Explains how to issue a PATCH request and swap returned HTML, including controls for the target, swap strategy, triggers, and request parameters.
+    tags:
+      - attribute
+      - http-method
+      - requests
+    keywords:
+      - hx-patch
+      - PATCH
+      - hx-target
+      - hx-swap
+      - hx-trigger
+      - parameters
+    concepts: []
+    category: reference
+    content_type: markdown
+    size: standard
+    grep_hint: null
+    headings:
+      - anchor: notes
+        title: Notes
+    links_to: []
+    links_from: []
+    frontmatter: {}
+    stale: false
+    stale_since: null
+    last_indexed: "2026-12-16T09:58:17Z"
+  - id: htmx-docs:attributes/hx-delete.md
+    source: htmx-docs
+    path: attributes/hx-delete.md
+    title: hx-delete
+    summary: Explains how to issue a DELETE request and swap returned HTML, with notes on targets, triggers, and removing an element after a successful deletion.
+    tags:
+      - attribute
+      - http-method
+      - requests
+    keywords:
+      - hx-delete
+      - DELETE
+      - hx-target
+      - hx-swap
+      - '204'
+      - '200'
+    concepts: []
+    category: reference
+    content_type: markdown
+    size: standard
+    grep_hint: null
+    headings:
+      - anchor: notes
+        title: Notes
+    links_to: []
+    links_from: []
+    frontmatter: {}
+    stale: false
+    stale_since: null
+    last_indexed: "2026-12-16T09:58:17Z"
+  - id: htmx-docs:attributes/hx-trigger.md
+    source: htmx-docs
+    path: attributes/hx-trigger.md
+    title: hx-trigger
+    summary: Describes event and polling triggers for requests, including filters, timing and queue modifiers, event sources, and multiple trigger specifications.
+    tags:
+      - attribute
+      - events
+      - requests
+      - polling
+    keywords:
+      - hx-trigger
+      - delay
+      - throttle
+      - queue
+      - intersect
+      - revealed
+      - HX-Trigger
+    concepts: []
+    category: reference
+    content_type: markdown
+    size: standard
+    grep_hint: null
+    headings:
+      - anchor: standard-events
+        title: Standard Events
+      - anchor: standard-event-filters
+        title: Standard Event Filters
+      - anchor: standard-event-modifiers
+        title: Standard Event Modifiers
+      - anchor: non-standard-events
+        title: Non-standard Events
+      - anchor: triggering-via-the-hx-trigger-header
+        title: Triggering via the `HX-Trigger` header
+      - anchor: polling
+        title: Polling
+      - anchor: multiple-triggers
+        title: Multiple Triggers
+      - anchor: via-javascript
+        title: Via JavaScript
+      - anchor: notes
+        title: Notes
+    links_to: []
+    links_from: []
+    frontmatter: {}
+    stale: false
+    stale_since: null
+    last_indexed: "2026-12-16T09:58:17Z"
+  - id: htmx-docs:attributes/hx-target.md
+    source: htmx-docs
+    path: attributes/hx-target.md
+    title: hx-target
+    summary: Shows how to direct a response swap to an element other than the request source, using CSS selectors and extended relative selectors.
+    tags:
+      - attribute
+      - dom
+      - selectors
+      - requests
+    keywords:
+      - hx-target
+      - CSS selector
+      - closest
+      - find
+      - next
+      - previous
+    concepts: []
+    category: reference
+    content_type: markdown
+    size: standard
+    grep_hint: null
+    headings:
+      - anchor: notes
+        title: Notes
+    links_to: []
+    links_from: []
+    frontmatter: {}
+    stale: false
+    stale_since: null
+    last_indexed: "2026-12-16T09:58:17Z"
+  - id: htmx-docs:attributes/hx-swap.md
+    source: htmx-docs
+    path: attributes/hx-swap.md
+    title: hx-swap
+    summary: Documents response swap strategies and modifiers for timing, view transitions, title handling, scrolling, and focus behavior.
+    tags:
+      - attribute
+      - dom
+      - swapping
+      - transitions
+    keywords:
+      - hx-swap
+      - innerHTML
+      - outerHTML
+      - transition
+      - settle
+      - focus-scroll
+    concepts: []
+    category: reference
+    content_type: markdown
+    size: standard
+    grep_hint: null
+    headings:
+      - anchor: modifiers
+        title: Modifiers
+      - anchor: transition-transition
+        title: 'Transition: `transition`'
+      - anchor: timing-swap-settle
+        title: 'Timing: `swap` & `settle`'
+      - anchor: title-ignoretitle
+        title: 'Title: `ignoreTitle`'
+      - anchor: scrolling-scroll-show
+        title: 'Scrolling: `scroll` & `show`'
+      - anchor: focus-scroll
+        title: Focus scroll
+      - anchor: notes
+        title: Notes
+    links_to: []
+    links_from: []
+    frontmatter: {}
+    stale: false
+    stale_since: null
+    last_indexed: "2026-12-16T09:58:17Z"
+  - id: htmx-docs:attributes/hx-select.md
+    source: htmx-docs
+    path: attributes/hx-select.md
+    title: hx-select
+    summary: Explains how to select elements from a server response for swapping into the page using a CSS query selector.
+    tags:
+      - attribute
+      - dom
+      - selectors
+      - swapping
+    keywords:
+      - hx-select
+      - CSS selector
+      - response
+      - hx-swap
+      - outerHTML
+    concepts: []
+    category: reference
+    content_type: markdown
+    size: standard
+    grep_hint: null
+    headings:
+      - anchor: notes
+        title: Notes
+    links_to: []
+    links_from: []
+    frontmatter: {}
+    stale: false
+    stale_since: null
+    last_indexed: "2026-12-16T09:58:17Z"
+  - id: htmx-docs:attributes/hx-vals.md
+    source: htmx-docs
+    path: attributes/hx-vals.md
+    title: hx-vals
+    summary: Explains how to add fixed or dynamically evaluated values to request parameters, including JSON values, JavaScript expressions, and security considerations.
+    tags:
+      - attribute
+      - parameters
+      - requests
+      - security
+    keywords:
+      - hx-vals
+      - JSON
+      - 'javascript:'
+      - 'js:'
+      - parameters
+      - XSS
+    concepts: []
+    category: reference
+    content_type: markdown
+    size: standard
+    grep_hint: null
+    headings:
+      - anchor: security-considerations
+        title: Security Considerations
+      - anchor: notes
+        title: Notes
+    links_to: []
+    links_from: []
+    frontmatter: {}
+    stale: false
+    stale_since: null
+    last_indexed: "2026-12-16T09:58:17Z"
+  - id: htmx-docs:attributes/hx-on.md
+    source: htmx-docs
+    path: attributes/hx-on.md
+    title: hx-on
+    summary: Describes inline event handlers using hx-on attributes for standard DOM and htmx events, including naming syntax, shorthand forms, and limitations.
+    tags:
+      - attribute
+      - events
+      - javascript
+      - scripting
+    keywords:
+      - hx-on
+      - htmx events
+      - kebab-case
+      - camelCase
+      - event
+      - Locality of Behaviour
+    concepts: []
+    category: reference
+    content_type: markdown
+    size: standard
+    grep_hint: null
+    headings:
+      - anchor: hx-on-deprecated
+        title: hx-on (deprecated)
+      - anchor: symbols
+        title: Symbols
+      - anchor: notes
+        title: Notes
+    links_to: []
+    links_from: []
+    frontmatter: {}
+    stale: false
+    stale_since: null
+    last_indexed: "2026-12-16T09:58:17Z"
+  - id: htmx-docs:attributes/hx-push-url.md
+    source: htmx-docs
+    path: attributes/hx-push-url.md
+    title: hx-push-url
+    summary: Explains how to add a URL to browser history after a request, including boolean and explicit URL values, cache snapshots, and inherited behavior.
+    tags:
+      - attribute
+      - history
+      - navigation
+      - requests
+    keywords:
+      - hx-push-url
+      - history.pushState
+      - history cache
+      - HX-Push-Url
+      - hx-history-elt
+    concepts: []
+    category: reference
+    content_type: markdown
+    size: standard
+    grep_hint: null
+    headings:
+      - anchor: notes
+        title: Notes
+    links_to: []
+    links_from: []
+    frontmatter: {}
+    stale: false
+    stale_since: null
+    last_indexed: "2026-12-16T09:58:17Z"
+  - id: htmx-docs:attributes/hx-boost.md
+    source: htmx-docs
+    path: attributes/hx-boost.md
+    title: hx-boost
+    summary: Explains how to enhance ordinary same-origin links and forms into AJAX requests while retaining progressive enhancement and browser history behavior.
+    tags:
+      - attribute
+      - progressive-enhancement
+      - navigation
+      - requests
+    keywords:
+      - hx-boost
+      - anchors
+      - forms
+      - HX-Boosted
+      - AJAX
+      - hx-push-url
+    concepts: []
+    category: reference
+    content_type: markdown
+    size: standard
+    grep_hint: null
+    headings:
+      - anchor: notes
+        title: Notes
+    links_to: []
+    links_from: []
+    frontmatter: {}
+    stale: false
+    stale_since: null
+    last_indexed: "2026-12-16T09:58:17Z"
+  - id: htmx-docs:attributes/hx-confirm.md
+    source: htmx-docs
+    path: attributes/hx-confirm.md
+    title: hx-confirm
+    summary: Explains how to prompt users to confirm an action before a request, and how to customize confirmation using the htmx confirmation event.
+    tags:
+      - attribute
+      - confirmation
+      - events
+      - requests
+    keywords:
+      - hx-confirm
+      - window.confirm
+      - htmx:confirm
+      - issueRequest
+      - skipConfirmation
+    concepts: []
+    category: reference
+    content_type: markdown
+    size: standard
+    grep_hint: null
+    headings:
+      - anchor: event-details
+        title: Event details
+      - anchor: notes
+        title: Notes
+    links_to: []
+    links_from: []
+    frontmatter: {}
+    stale: false
+    stale_since: null
+    last_indexed: "2026-12-16T09:58:17Z"
+  - id: htmx-docs:attributes/hx-prompt.md
+    source: htmx-docs
+    path: attributes/hx-prompt.md
+    title: hx-prompt
+    summary: Explains how to show a prompt before a request and send the user's response in the HX-Prompt request header.
+    tags:
+      - attribute
+      - prompt
+      - requests
+      - headers
+    keywords:
+      - hx-prompt
+      - HX-Prompt
+      - prompt
+      - request header
+    concepts: []
+    category: reference
+    content_type: markdown
+    size: standard
+    grep_hint: null
+    headings:
+      - anchor: notes
+        title: Notes
+    links_to: []
+    links_from: []
+    frontmatter: {}
+    stale: false
+    stale_since: null
+    last_indexed: "2026-12-16T09:58:17Z"
+  - id: htmx-docs:attributes/hx-indicator.md
+    source: htmx-docs
+    path: attributes/hx-indicator.md
+    title: hx-indicator
+    summary: Describes how to mark elements with htmx-request during a request to display loading indicators, including CSS selectors, inherited values, and styling options.
+    tags:
+      - attribute
+      - requests
+      - loading-state
+      - css
+    keywords:
+      - hx-indicator
+      - htmx-request
+      - htmx-indicator
+      - opacity
+      - includeIndicatorStyles
+    concepts: []
+    category: reference
+    content_type: markdown
+    size: standard
+    grep_hint: null
+    headings:
+      - anchor: demo
+        title: Demo
+      - anchor: notes
+        title: Notes
+    links_to: []
+    links_from: []
+    frontmatter: {}
+    stale: false
+    stale_since: null
+    last_indexed: "2026-12-16T09:58:17Z"
+  - id: htmx-docs:attributes/hx-disabled-elt.md
+    source: htmx-docs
+    path: attributes/hx-disabled-elt.md
+    title: hx-disabled-elt
+    summary: Explains how to disable selected elements while a request is in flight using CSS and extended selectors, including multiple and inherited selectors.
+    tags:
+      - attribute
+      - requests
+      - forms
+      - selectors
+    keywords:
+      - hx-disabled-elt
+      - disabled
+      - closest
+      - find
+      - next
+      - previous
+    concepts: []
+    category: reference
+    content_type: markdown
+    size: standard
+    grep_hint: null
+    headings:
+      - anchor: notes
+        title: Notes
+    links_to: []
+    links_from: []
+    frontmatter: {}
+    stale: false
+    stale_since: null
+    last_indexed: "2026-12-16T09:58:17Z"
+  - id: htmx-docs:attributes/hx-include.md
+    source: htmx-docs
+    path: attributes/hx-include.md
+    title: hx-include
+    summary: Explains how to include additional input values in a request using CSS or extended selectors, with notes on inheritance and disabled inputs.
+    tags:
+      - attribute
+      - parameters
+      - forms
+      - selectors
+    keywords:
+      - hx-include
+      - input values
+      - CSS selector
+      - inherit
+      - disabled inputs
+    concepts: []
+    category: reference
+    content_type: markdown
+    size: standard
+    grep_hint: null
+    headings:
+      - anchor: notes
+        title: Notes
+    links_to: []
+    links_from: []
+    frontmatter: {}
+    stale: false
+    stale_since: null
+    last_indexed: "2026-12-16T09:58:17Z"
+  - id: htmx-docs:attributes/hx-params.md
+    source: htmx-docs
+    path: attributes/hx-params.md
+    title: hx-params
+    summary: Describes how to filter request parameters by including all, none, selected names, or all except specified names.
+    tags:
+      - attribute
+      - parameters
+      - requests
+    keywords:
+      - hx-params
+      - parameter list
+      - none
+      - not
+      - GET
+    concepts: []
+    category: reference
+    content_type: markdown
+    size: standard
+    grep_hint: null
+    headings:
+      - anchor: notes
+        title: Notes
+    links_to: []
+    links_from: []
+    frontmatter: {}
+    stale: false
+    stale_since: null
+    last_indexed: "2026-12-16T09:58:17Z"
+  - id: htmx-docs:attributes/hx-headers.md
+    source: htmx-docs
+    path: attributes/hx-headers.md
+    title: hx-headers
+    summary: Explains how to add fixed or dynamically evaluated HTTP headers to requests, including inheritance, CSRF support, and security considerations.
+    tags:
+      - attribute
+      - headers
+      - requests
+      - security
+    keywords:
+      - hx-headers
+      - JSON
+      - 'javascript:'
+      - 'js:'
+      - CSRF
+      - XSS
+    concepts: []
+    category: reference
+    content_type: markdown
+    size: standard
+    grep_hint: null
+    headings:
+      - anchor: security-considerations
+        title: Security Considerations
+      - anchor: notes
+        title: Notes
+    links_to: []
+    links_from: []
+    frontmatter: {}
+    stale: false
+    stale_since: null
+    last_indexed: "2026-12-16T09:58:17Z"
+  - id: htmx-docs:attributes/hx-sync.md
+    source: htmx-docs
+    path: attributes/hx-sync.md
+    title: hx-sync
+    summary: Describes how to coordinate requests from multiple elements using drop, abort, replace, and queue strategies, with examples for forms and search.
+    tags:
+      - attribute
+      - requests
+      - synchronization
+      - forms
+    keywords:
+      - hx-sync
+      - drop
+      - abort
+      - replace
+      - queue
+      - hx-trigger
+    concepts: []
+    category: reference
+    content_type: markdown
+    size: standard
+    grep_hint: null
+    headings:
+      - anchor: notes
+        title: Notes
+    links_to: []
+    links_from: []
+    frontmatter: {}
+    stale: false
+    stale_since: null
+    last_indexed: "2026-12-16T09:58:17Z"
+  - id: htmx-docs:attributes/hx-validate.md
+    source: htmx-docs
+    path: attributes/hx-validate.md
+    title: hx-validate
+    summary: Explains how to enable HTML5 form validation for elements that do not validate automatically before sending a request.
+    tags:
+      - attribute
+      - validation
+      - forms
+      - requests
+    keywords:
+      - hx-validate
+      - HTML5 Validation API
+      - input
+      - textarea
+      - select
+    concepts: []
+    category: reference
+    content_type: markdown
+    size: standard
+    grep_hint: null
+    headings:
+      - anchor: notes
+        title: Notes
+    links_to: []
+    links_from: []
+    frontmatter: {}
+    stale: false
+    stale_since: null
+    last_indexed: "2026-12-16T09:58:17Z"
+  - id: htmx-docs:attributes/hx-encoding.md
+    source: htmx-docs
+    path: attributes/hx-encoding.md
+    title: hx-encoding
+    summary: Explains how to set multipart/form-data encoding for requests, commonly to support file uploads, and notes that the attribute is inherited.
+    tags:
+      - attribute
+      - requests
+      - forms
+      - file-upload
+    keywords:
+      - hx-encoding
+      - multipart/form-data
+      - application/x-www-form-urlencoded
+      - file upload
+    concepts: []
+    category: reference
+    content_type: markdown
+    size: standard
+    grep_hint: null
+    headings:
+      - anchor: notes
+        title: Notes
+    links_to: []
+    links_from: []
+    frontmatter: {}
+    stale: false
+    stale_since: null
+    last_indexed: "2026-12-16T09:58:17Z"
+  - id: htmx-docs:attributes/hx-request.md
+    source: htmx-docs
+    path: attributes/hx-request.md
+    title: hx-request
+    summary: Describes request-level options for setting timeouts, credentials, and header suppression using JSON-like or dynamically evaluated values.
+    tags:
+      - attribute
+      - requests
+      - configuration
+      - security
+    keywords:
+      - hx-request
+      - timeout
+      - credentials
+      - noHeaders
+      - 'javascript:'
+      - JSON
+    concepts: []
+    category: reference
+    content_type: markdown
+    size: standard
+    grep_hint: null
+    headings:
+      - anchor: notes
+        title: Notes
+    links_to: []
+    links_from: []
+    frontmatter: {}
+    stale: false
+    stale_since: null
+    last_indexed: "2026-12-16T09:58:17Z"
+  - id: htmx-docs:attributes/hx-select-oob.md
+    source: htmx-docs
+    path: attributes/hx-select-oob.md
+    title: hx-select-oob
+    summary: Selects elements from an htmx response to swap out of band, in addition to the primary selected content. Values may include a CSS selector and optional swap strategy.
+    tags:
+      - attributes
+      - swapping
+      - out-of-band
+    keywords:
+      - hx-select-oob
+      - hx-select
+      - hx-swap
+      - CSS selector
+      - outerHTML
+      - DOM
+    concepts: []
+    category: reference
+    content_type: markdown
+    size: standard
+    grep_hint: null
+    headings:
+      - anchor: notes
+        title: Notes
+    links_to: []
+    links_from: []
+    frontmatter: {}
+    stale: false
+    stale_since: null
+    last_indexed: "2026-12-16T09:58:17Z"
+  - id: htmx-docs:attributes/hx-swap-oob.md
+    source: htmx-docs
+    path: attributes/hx-swap-oob.md
+    title: hx-swap-oob
+    summary: Marks response content for swapping into the DOM outside the normal request target. Documents swap strategies, selector targeting, and handling of nested swaps, tables, lists, and SVG content.
+    tags:
+      - attributes
+      - swapping
+      - out-of-band
+    keywords:
+      - hx-swap-oob
+      - hx-swap
+      - DOM
+      - outerHTML
+      - template
+      - allowNestedOobSwaps
+    concepts: []
+    category: reference
+    content_type: markdown
+    size: standard
+    grep_hint: null
+    headings:
+      - anchor: using-alternate-swap-strategies
+        title: Using alternate swap strategies
+      - anchor: troublesome-tables-and-lists
+        title: Troublesome Tables and lists
+      - anchor: slippery-svgs
+        title: Slippery SVGs
+      - anchor: nested-oob-swaps
+        title: Nested OOB Swaps
+      - anchor: notes
+        title: Notes
+    links_to: []
+    links_from: []
+    frontmatter: {}
+    stale: false
+    stale_since: null
+    last_indexed: "2026-12-16T09:58:17Z"
+  - id: htmx-docs:attributes/hx-replace-url.md
+    source: htmx-docs
+    path: attributes/hx-replace-url.md
+    title: hx-replace-url
+    summary: Replaces the current browser URL after an htmx request without creating a new history entry. Describes boolean and explicit URL values and its relationship to response headers and hx-push-url.
+    tags:
+      - attributes
+      - history
+      - navigation
+    keywords:
+      - hx-replace-url
+      - history.replaceState
+      - localStorage
+      - HX-Replace-Url
+      - hx-history-elt
+      - hx-push-url
+    concepts: []
+    category: reference
+    content_type: markdown
+    size: standard
+    grep_hint: null
+    headings:
+      - anchor: notes
+        title: Notes
+    links_to: []
+    links_from: []
+    frontmatter: {}
+    stale: false
+    stale_since: null
+    last_indexed: "2026-12-16T09:58:17Z"
+  - id: htmx-docs:attributes/hx-history.md
+    source: htmx-docs
+    path: attributes/hx-history.md
+    title: hx-history
+    summary: Prevents the current page state from being stored in htmx's localStorage history cache, which is useful for sensitive content. History restoration then fetches the page from the server.
+    tags:
+      - attributes
+      - history
+      - security
+    keywords:
+      - hx-history
+      - localStorage
+      - history cache
+      - snapshot
+      - hx-history-elt
+    concepts: []
+    category: reference
+    content_type: markdown
+    size: standard
+    grep_hint: null
+    headings:
+      - anchor: notes
+        title: Notes
+    links_to: []
+    links_from: []
+    frontmatter: {}
+    stale: false
+    stale_since: null
+    last_indexed: "2026-12-16T09:58:17Z"
+  - id: htmx-docs:attributes/hx-history-elt.md
+    source: htmx-docs
+    path: attributes/hx-history-elt.md
+    title: hx-history-elt
+    summary: Chooses which element htmx snapshots and restores during history navigation, instead of the default body element. Notes that the selected element should remain visible for reliable restoration.
+    tags:
+      - attributes
+      - history
+      - navigation
+    keywords:
+      - hx-history-elt
+      - body
+      - snapshot
+      - restore
+      - history navigation
+    concepts: []
+    category: reference
+    content_type: markdown
+    size: standard
+    grep_hint: null
+    headings:
+      - anchor: notes
+        title: Notes
+    links_to: []
+    links_from: []
+    frontmatter: {}
+    stale: false
+    stale_since: null
+    last_indexed: "2026-12-16T09:58:17Z"
+  - id: htmx-docs:attributes/hx-preserve.md
+    source: htmx-docs
+    path: attributes/hx-preserve.md
+    title: hx-preserve
+    summary: Keeps identified elements intact when htmx replaces an ancestor by matching their IDs in the response. Covers limitations and preservation during history and out-of-band swaps.
+    tags:
+      - attributes
+      - swapping
+      - DOM
+    keywords:
+      - hx-preserve
+      - id
+      - hx-swap
+      - history
+      - hx-swap-oob
+      - morphdom
+    concepts: []
+    category: reference
+    content_type: markdown
+    size: standard
+    grep_hint: null
+    headings:
+      - anchor: notes
+        title: Notes
+    links_to: []
+    links_from: []
+    frontmatter: {}
+    stale: false
+    stale_since: null
+    last_indexed: "2026-12-16T09:58:17Z"
+  - id: htmx-docs:attributes/hx-ext.md
+    source: htmx-docs
+    path: attributes/hx-ext.md
+    title: hx-ext
+    summary: Enables one or more htmx extensions for an element and its descendants. Explains inheritance, merging, and how to ignore a parent-enabled extension.
+    tags:
+      - attributes
+      - extensions
+      - configuration
+    keywords:
+      - hx-ext
+      - extension
+      - ignore
+      - inheritance
+      - DOM
+    concepts: []
+    category: reference
+    content_type: markdown
+    size: standard
+    grep_hint: null
+    headings:
+      - anchor: notes
+        title: Notes
+    links_to: []
+    links_from: []
+    frontmatter: {}
+    stale: false
+    stale_since: null
+    last_indexed: "2026-12-16T09:58:17Z"
+  - id: htmx-docs:attributes/hx-disable.md
+    source: htmx-docs
+    path: attributes/hx-disable.md
+    title: hx-disable
+    summary: Disables htmx processing for an element and all descendants, including content that might otherwise contain htmx behavior. The setting cannot be reversed by a child element.
+    tags:
+      - attributes
+      - security
+      - configuration
+    keywords:
+      - hx-disable
+      - HTML escaping
+      - user-generated content
+      - XSS
+      - inheritance
+    concepts: []
+    category: reference
+    content_type: markdown
+    size: standard
+    grep_hint: null
+    headings:
+      - anchor: notes
+        title: Notes
+    links_to: []
+    links_from: []
+    frontmatter: {}
+    stale: false
+    stale_since: null
+    last_indexed: "2026-12-16T09:58:17Z"
+  - id: htmx-docs:attributes/hx-inherit.md
+    source: htmx-docs
+    path: attributes/hx-inherit.md
+    title: hx-inherit
+    summary: Manually enables inheritance of selected htmx attributes, particularly when automatic inheritance is disabled globally. Shows how to enable all or named attributes for descendants.
+    tags:
+      - attributes
+      - inheritance
+      - configuration
+    keywords:
+      - hx-inherit
+      - htmx.config.disableInheritance
+      - hx-target
+      - hx-select
+      - attribute inheritance
+    concepts: []
+    category: reference
+    content_type: markdown
+    size: standard
+    grep_hint: null
+    headings:
+      - anchor: notes
+        title: Notes
+    links_to: []
+    links_from: []
+    frontmatter: {}
+    stale: false
+    stale_since: null
+    last_indexed: "2026-12-16T09:58:17Z"
+  - id: htmx-docs:attributes/hx-disinherit.md
+    source: htmx-docs
+    path: attributes/hx-disinherit.md
+    title: hx-disinherit
+    summary: Controls which inherited htmx attributes are blocked for descendants, allowing all or selected attributes to be excluded. Examples demonstrate overriding inherited request behavior in parts of a page.
+    tags:
+      - attributes
+      - inheritance
+      - configuration
+    keywords:
+      - hx-disinherit
+      - hx-boost
+      - hx-select
+      - hx-target
+      - attribute inheritance
+    concepts: []
+    category: reference
+    content_type: markdown
+    size: standard
+    grep_hint: null
+    headings:
+      - anchor: notes
+        title: Notes
+    links_to: []
+    links_from: []
+    frontmatter: {}
+    stale: false
+    stale_since: null
+    last_indexed: "2026-12-16T09:58:17Z"
+  - id: htmx-docs:attributes/hx-vars.md
+    source: htmx-docs
+    path: attributes/hx-vars.md
+    title: hx-vars
+    summary: Documents the deprecated mechanism for dynamically adding computed values to htmx request parameters. Warns that its JavaScript expressions can create XSS risks and recommends hx-vals instead.
+    tags:
+      - attributes
+      - requests
+      - security
+      - deprecated
+    keywords:
+      - hx-vars
+      - hx-vals
+      - AJAX
+      - JavaScript expressions
+      - XSS
+      - request parameters
+    concepts: []
+    category: reference
+    content_type: markdown
+    size: standard
+    grep_hint: null
+    headings:
+      - anchor: security-considerations
+        title: Security Considerations
+      - anchor: notes
+        title: Notes
+    links_to: []
+    links_from: []
+    frontmatter: {}
+    stale: false
+    stale_since: null
+    last_indexed: "2026-12-16T09:58:17Z"
+  - id: htmx-docs:headers/hx-location.md
+    source: htmx-docs
+    path: headers/hx-location.md
+    title: HX-Location Response Header
+    summary: Triggers client-side navigation through an AJAX request without a full page reload, creating a history entry. JSON values can configure the path, target, swap, request values, and history behavior.
+    tags:
+      - headers
+      - navigation
+      - history
+    keywords:
+      - HX-Location
+      - hx-boost
+      - ajax
+      - target
+      - swap
+      - push
+      - replace
+    concepts: []
+    category: reference
+    content_type: markdown
+    size: standard
+    grep_hint: null
+    headings:
+      - anchor: notes
+        title: Notes
+    links_to: []
+    links_from: []
+    frontmatter: {}
+    stale: false
+    stale_since: null
+    last_indexed: "2026-12-16T09:58:17Z"
+  - id: htmx-docs:headers/hx-push-url.md
+    source: htmx-docs
+    path: headers/hx-push-url.md
+    title: HX-Push-Url Response Header
+    summary: Pushes a URL into browser history after an htmx response, creating a new back/forward entry. The header can also disable history updates and overrides attribute behavior.
+    tags:
+      - headers
+      - history
+      - navigation
+    keywords:
+      - HX-Push-Url
+      - history.pushState
+      - hx-push-url
+      - 'false'
+      - response headers
+    concepts: []
+    category: reference
+    content_type: markdown
+    size: standard
+    grep_hint: null
+    headings:
+      - anchor: notes
+        title: Notes
+    links_to: []
+    links_from: []
+    frontmatter: {}
+    stale: false
+    stale_since: null
+    last_indexed: "2026-12-16T09:58:17Z"
+  - id: htmx-docs:headers/hx-redirect.md
+    source: htmx-docs
+    path: headers/hx-redirect.md
+    title: HX-Redirect Response Header
+    summary: Redirects the browser to a new URL with a full page reload, useful for destinations requiring different document head content or scripts. Contrasts with the AJAX-based HX-Location header.
+    tags:
+      - headers
+      - navigation
+      - redirect
+    keywords:
+      - HX-Redirect
+      - HX-Location
+      - full reload
+      - URL
+      - 3xx
+    concepts: []
+    category: reference
+    content_type: markdown
+    size: standard
+    grep_hint: null
+    headings:
+      - anchor: notes
+        title: Notes
+    links_to: []
+    links_from: []
+    frontmatter: {}
+    stale: false
+    stale_since: null
+    last_indexed: "2026-12-16T09:58:17Z"
+  - id: htmx-docs:headers/hx-replace-url.md
+    source: htmx-docs
+    path: headers/hx-replace-url.md
+    title: HX-Replace-Url Response Header
+    summary: Replaces the current browser history URL without adding a new history entry. Describes URL and false values and explains how the header overrides the hx-replace-url attribute.
+    tags:
+      - headers
+      - history
+      - navigation
+    keywords:
+      - HX-Replace-Url
+      - history.replaceState
+      - hx-replace-url
+      - same origin
+      - 'false'
+    concepts: []
+    category: reference
+    content_type: markdown
+    size: standard
+    grep_hint: null
+    headings:
+      - anchor: notes
+        title: Notes
+    links_to: []
+    links_from: []
+    frontmatter: {}
+    stale: false
+    stale_since: null
+    last_indexed: "2026-12-16T09:58:17Z"
+  - id: htmx-docs:headers/hx-trigger.md
+    source: htmx-docs
+    path: headers/hx-trigger.md
+    title: HX-Trigger Response Headers
+    summary: Uses response headers to dispatch client-side events immediately or after swap and settling. Supports event details, multiple named events, and targeting other elements.
+    tags:
+      - headers
+      - events
+      - responses
+    keywords:
+      - HX-Trigger
+      - HX-Trigger-After-Settle
+      - HX-Trigger-After-Swap
+      - JavaScript events
+      - JSON
+      - target
+    concepts: []
+    category: reference
+    content_type: markdown
+    size: standard
+    grep_hint: null
+    headings:
+      - anchor: targeting-other-elements
+        title: Targeting Other Elements
+      - anchor: multiple-triggers
+        title: Multiple Triggers
+      - anchor: notes
+        title: Notes
+    links_to: []
+    links_from: []
+    frontmatter: {}
+    stale: false
+    stale_since: null
+    last_indexed: "2026-12-16T09:58:17Z"
+  - id: htmx-docs:extensions/sse.md
+    source: htmx-docs
+    path: extensions/sse.md
+    title: htmx Server Sent Event (SSE) Extension
+    summary: Connects HTML elements to Server-Sent Event streams and swaps named or unnamed event data into the page in real time. Covers installation, event-triggered requests, reconnection, events, and migration from hx-sse.
+    tags:
+      - extensions
+      - server-sent-events
+      - realtime
+    keywords:
+      - sse-connect
+      - sse-swap
+      - sse-close
+      - EventSource
+      - hx-trigger
+      - exponential backoff
+    concepts: []
+    category: guide
+    content_type: markdown
+    size: standard
+    grep_hint: null
+    headings:
+      - anchor: installing
+        title: Installing
+      - anchor: usage
+        title: Usage
+      - anchor: connecting-to-an-sse-server
+        title: Connecting to an SSE Server
+      - anchor: receiving-named-events
+        title: Receiving Named Events
+      - anchor: receiving-unnamed-events
+        title: Receiving Unnamed Events
+      - anchor: receiving-multiple-events
+        title: Receiving Multiple Events
+      - anchor: trigger-server-callbacks
+        title: Trigger Server Callbacks
+      - anchor: automatic-reconnection
+        title: Automatic Reconnection
+      - anchor: testing-sse-connections-with-the-demo-server
+        title: Testing SSE Connections with the Demo Server
+      - anchor: migrating-from-previous-versions
+        title: Migrating from Previous Versions
+      - anchor: listening-to-events-dispatched-by-this-extension
+        title: Listening to events dispatched by this extension
+      - anchor: htmx-sseopen
+        title: '`htmx:sseOpen`'
+      - anchor: details
+        title: Details
+      - anchor: htmx-sseerror
+        title: '`htmx:sseError`'
+      - anchor: details
+        title: Details
+      - anchor: htmx-ssebeforemessage
+        title: '`htmx:sseBeforeMessage`'
+      - anchor: details
+        title: Details
+      - anchor: htmx-ssemessage
+        title: '`htmx:sseMessage`'
+      - anchor: htmx-sseclose
+        title: '`htmx:sseClose`'
+      - anchor: details
+        title: Details
+      - anchor: additional-sse-resources
+        title: Additional SSE Resources
+    links_to: []
+    links_from: []
+    frontmatter: {}
+    stale: false
+    stale_since: null
+    last_indexed: "2026-12-16T09:58:17Z"
+  - id: htmx-docs:extensions/ws.md
+    source: htmx-docs
+    path: extensions/ws.md
+    title: htmx Web Socket extension
+    summary: Enables bidirectional WebSocket communication from HTML, including receiving out-of-band swaps and sending serialized form data. Covers setup, reconnecting, configuration, events, and migration from hx-ws.
+    tags:
+      - extensions
+      - websockets
+      - realtime
+    keywords:
+      - ws-connect
+      - ws-send
+      - WebSocket
+      - hx-swap-oob
+      - HEADERS
+      - wsReconnectDelay
+    concepts: []
+    category: guide
+    content_type: markdown
+    size: standard
+    grep_hint: null
+    headings:
+      - anchor: installing
+        title: Installing
+      - anchor: usage
+        title: Usage
+      - anchor: configuration
+        title: Configuration
+      - anchor: receiving-messages-from-a-websocket
+        title: Receiving Messages from a WebSocket
+      - anchor: sending-messages-to-a-websocket
+        title: Sending Messages to a WebSocket
+      - anchor: automatic-reconnection
+        title: Automatic Reconnection
+      - anchor: events
+        title: Events
+      - anchor: event-htmx-wsconnecting-htmx-wsconnecting
+        title: Event - `htmx:wsConnecting` {#htmx:wsConnecting}
+      - anchor: details
+        title: Details
+      - anchor: event-htmx-wsopen-htmx-wsopen
+        title: Event - `htmx:wsOpen` {#htmx:wsOpen}
+      - anchor: details
+        title: Details
+      - anchor: event-htmx-wsclose-htmx-wsclose
+        title: Event - `htmx:wsClose` {#htmx:wsClose}
+      - anchor: details
+        title: Details
+      - anchor: event-htmx-wserror-htmx-wserror
+        title: Event - `htmx:wsError` {#htmx:wsError}
+      - anchor: details
+        title: Details
+      - anchor: event-htmx-wsbeforemessage-htmx-wsbeforemessage
+        title: Event - `htmx:wsBeforeMessage` {#htmx:wsBeforeMessage}
+      - anchor: event-htmx-wsaftermessage-htmx-wsaftermessage
+        title: Event - `htmx:wsAfterMessage` {#htmx:wsAfterMessage}
+      - anchor: event-htmx-wsconfigsend-htmx-wsconfigsend
+        title: Event - `htmx:wsConfigSend` {#htmx:wsConfigSend}
+      - anchor: details
+        title: Details
+      - anchor: event-htmx-wsbeforesend-htmx-wsbeforesend
+        title: Event - `htmx:wsBeforeSend` {#htmx:wsBeforeSend}
+      - anchor: details
+        title: Details
+      - anchor: event-htmx-wsaftersend-htmx-wsaftersend
+        title: Event - `htmx:wsAfterSend` {#htmx:wsAfterSend}
+      - anchor: details
+        title: Details
+      - anchor: socket-wrapper
+        title: Socket wrapper
+      - anchor: testing-with-the-demo-server
+        title: Testing with the Demo Server
+      - anchor: migrating-from-previous-versions
+        title: Migrating from Previous Versions
+    links_to: []
+    links_from: []
+    frontmatter: {}
+    stale: false
+    stale_since: null
+    last_indexed: "2026-12-16T09:58:17Z"
+  - id: htmx-docs:extensions/idiomorph.md
+    source: htmx-docs
+    path: extensions/idiomorph.md
+    title: htmx Idiomorph Extension
+    summary: Adds DOM morphing as an htmx swap strategy to preserve existing nodes while updating the page. Describes installation and the morph, morph:outerHTML, and morph:innerHTML strategies.
+    tags:
+      - extensions
+      - swapping
+      - DOM
+    keywords:
+      - Idiomorph
+      - morph
+      - morph:outerHTML
+      - morph:innerHTML
+      - DOM
+      - hx-swap
+    concepts: []
+    category: guide
+    content_type: markdown
+    size: standard
+    grep_hint: null
+    headings:
+      - anchor: installing
+        title: Installing
+      - anchor: usage
+        title: Usage
+    links_to: []
+    links_from: []
+    frontmatter: {}
+    stale: false
+    stale_since: null
+    last_indexed: "2026-12-16T09:58:17Z"
+  - id: htmx-docs:extensions/preload.md
+    source: htmx-docs
+    path: extensions/preload.md
+    title: htmx Preload Extension
+    summary: Preloads eligible GET resources into the browser cache before users request them, improving perceived navigation speed. Explains installation, triggers, forms, images, configuration, and tradeoffs in bandwidth and server load.
+    tags:
+      - extensions
+      - performance
+      - preloading
+    keywords:
+      - preload
+      - HX-Preloaded
+      - mousedown
+      - mouseover
+      - hx-get
+      - Cache-Control
+    concepts: []
+    category: guide
+    content_type: markdown
+    size: standard
+    grep_hint: null
+    headings:
+      - anchor: installing
+        title: Installing
+      - anchor: usage
+        title: Usage
+      - anchor: inheriting-preload-settings
+        title: Inheriting Preload Settings
+      - anchor: preloading-forms
+        title: Preloading Forms
+      - anchor: preloading-of-linked-images
+        title: Preloading of Linked Images
+      - anchor: configuration
+        title: Configuration
+      - anchor: preload-mousedown-default
+        title: preload="mousedown" (DEFAULT)
+      - anchor: preload-mouseover
+        title: preload="mouseover"
+      - anchor: preload-custom-event-name
+        title: preload="custom-event-name"
+      - anchor: preload-always
+        title: preload="always"
+      - anchor: about-touch-events
+        title: About Touch Events
+      - anchor: limitations
+        title: Limitations
+      - anchor: credits
+        title: Credits
+    links_to: []
+    links_from: []
+    frontmatter: {}
+    stale: false
+    stale_since: null
+    last_indexed: "2026-12-16T09:58:17Z"
+  - id: htmx-docs:extensions/response-targets.md
+    source: htmx-docs
+    path: extensions/response-targets.md
+    title: htmx Response Targets Extension
+    summary: Routes responses to different DOM targets based on HTTP status codes using hx-target-[CODE] attributes. Covers error targets, wildcard matching, configuration, and interaction with HX-Retarget.
+    tags:
+      - extensions
+      - responses
+      - targeting
+    keywords:
+      - hx-target-[CODE]
+      - hx-target-error
+      - HX-Retarget
+      - isError
+      - HTTP status codes
+      - wildcard
+    concepts: []
+    category: guide
+    content_type: markdown
+    size: standard
+    grep_hint: null
+    headings:
+      - anchor: installing
+        title: Installing
+      - anchor: configure-optional
+        title: Configure (optional)
+      - anchor: usage
+        title: Usage
+      - anchor: wildcard-resolution
+        title: Wildcard resolution
+      - anchor: notes
+        title: Notes
+      - anchor: see-also
+        title: See also
+    links_to: []
+    links_from: []
+    frontmatter: {}
+    stale: false
+    stale_since: null
+    last_indexed: "2026-12-16T09:58:17Z"
+  - id: htmx-docs:extensions/head-support.md
+    source: htmx-docs
+    path: extensions/head-support.md
+    title: htmx Head Tag Support Extension
+    summary: Adds response head elements to the existing document head, using merge or append behavior according to request type and configuration. Describes preservation, re-evaluation, and lifecycle events.
+    tags:
+      - extensions
+      - HTML
+      - head
+    keywords:
+      - head-support
+      - hx-head
+      - hx-preserve
+      - re-eval
+      - htmx:afterHeadMerge
+      - head merge
+    concepts: []
+    category: guide
+    content_type: markdown
+    size: standard
+    grep_hint: null
+    headings:
+      - anchor: installing
+        title: Installing
+      - anchor: usage
+        title: Usage
+      - anchor: controlling-merge-behavior
+        title: Controlling Merge Behavior
+      - anchor: example
+        title: Example
+      - anchor: events
+        title: Events
+    links_to: []
+    links_from: []
+    frontmatter: {}
+    stale: false
+    stale_since: null
+    last_indexed: "2026-12-16T09:58:17Z"
+  - id: htmx-docs:extensions/htmx-1-compat.md
+    source: htmx-docs
+    path: extensions/htmx-1-compat.md
+    title: htmx 1.x Compatibility Extension
+    summary: Eases migration from htmx 1.x to htmx 2 by restoring several removed attributes and prior defaults. Clarifies which compatibility changes and legacy browser support are not provided.
+    tags:
+      - extensions
+      - compatibility
+      - migration
+    keywords:
+      - htmx-1-compat
+      - htmx 1.x
+      - htmx 2
+      - hx-ws
+      - hx-sse
+      - hx-on
+      - scrollBehavior
+    concepts: []
+    category: guide
+    content_type: markdown
+    size: standard
+    grep_hint: null
+    headings:
+      - anchor: installing
+        title: Installing
+      - anchor: what-it-covers
+        title: What it covers
+      - anchor: obsolete-attributes
+        title: Obsolete attributes
+      - anchor: default-changes
+        title: Default Changes
+      - anchor: what-it-does-not-cover
+        title: What it does not cover
+    links_to: []
+    links_from: []
+    frontmatter: {}
+    stale: false
+    stale_since: null
+    last_indexed: "2026-12-16T09:58:17Z"
+  - id: htmx-docs:extensions/building.md
+    source: htmx-docs
+    path: extensions/building.md
+    title: Building htmx Extensions
+    summary: Explains how to define an htmx extension and implement extension points for initialization, events, response transforms, swapping, and parameter encoding.
+    tags:
+      - extensions
+      - development
+      - API
+    keywords:
+      - htmx.defineExtension
+      - init
+      - getSelectors
+      - onEvent
+      - transformResponse
+      - handleSwap
+      - encodeParameters
+    concepts: []
+    category: guide
+    content_type: markdown
+    size: standard
+    grep_hint: null
+    headings: []
+    links_to: []
+    links_from: []
+    frontmatter: {}
+    stale: false
+    stale_since: null
+    last_indexed: "2026-12-16T09:58:17Z"
+  - id: htmx-docs:examples/click-to-edit.md
+    source: htmx-docs
+    path: examples/click-to-edit.md
+    title: Click to Edit
+    summary: Demonstrates inline editing of a contact record without refreshing the page. A GET replaces the display with an edit form, and a PUT submits changes and restores the updated display.
+    tags:
+      - examples
+      - editing
+      - forms
+    keywords:
+      - hx-get
+      - hx-put
+      - hx-target
+      - outerHTML
+      - contact
+      - inline editing
+    concepts: []
+    category: tutorial
+    content_type: markdown
+    size: standard
+    grep_hint: null
+    headings: []
+    links_to: []
+    links_from: []
+    frontmatter: {}
+    stale: false
+    stale_since: null
+    last_indexed: "2026-12-16T09:58:17Z"
+  - id: htmx-docs:examples/click-to-load.md
+    source: htmx-docs
+    path: examples/click-to-load.md
+    title: Click to Load
+    summary: Demonstrates loading the next page of table rows on demand using a button. The button's row is replaced with results that include a new button for loading the following page.
+    tags:
+      - examples
+      - pagination
+      - loading
+    keywords:
+      - hx-get
+      - hx-target
+      - hx-swap
+      - outerHTML
+      - page
+      - table rows
+    concepts: []
+    category: tutorial
+    content_type: markdown
+    size: standard
+    grep_hint: null
+    headings: []
+    links_to: []
+    links_from: []
+    frontmatter: {}
+    stale: false
+    stale_since: null
+    last_indexed: "2026-12-16T09:58:17Z"
+  - id: htmx-docs:examples/delete-row.md
+    source: htmx-docs
+    path: examples/delete-row.md
+    title: Delete Row
+    summary: Shows how to delete a table row with an htmx DELETE request and remove it after a timed swap. Includes inherited confirmation and CSS opacity transition for a fade-out effect.
+    tags:
+      - examples
+      - deletion
+      - tables
+    keywords:
+      - hx-delete
+      - hx-confirm
+      - hx-target
+      - closest tr
+      - hx-swap
+      - DELETE
+    concepts: []
+    category: tutorial
+    content_type: markdown
+    size: standard
+    grep_hint: null
+    headings: []
+    links_to: []
+    links_from: []
+    frontmatter: {}
+    stale: false
+    stale_since: null
+    last_indexed: "2026-12-16T09:58:17Z"
+  - id: htmx-docs:examples/edit-row.md
+    source: htmx-docs
+    path: examples/edit-row.md
+    title: Edit Row
+    summary: Demonstrates inline table-row editing with htmx requests, including switching a row into edit mode, cancelling, and saving changes. Uses JavaScript to manage a single active edit and hx-include to submit row fields.
+    tags:
+      - examples
+      - editing
+      - tables
+    keywords:
+      - hx-get
+      - hx-put
+      - hx-trigger
+      - hx-include
+      - closest tr
+      - cancel
+      - editing
+    concepts: []
+    category: tutorial
+    content_type: markdown
+    size: standard
+    grep_hint: null
+    headings: []
+    links_to: []
+    links_from: []
+    frontmatter: {}
+    stale: false
+    stale_since: null
+    last_indexed: "2026-12-16T09:58:17Z"
+  - id: htmx-docs:examples/lazy-load.md
+    source: htmx-docs
+    path: examples/lazy-load.md
+    title: Lazy Loading
+    summary: Loads a graph when its container enters the page lifecycle using an htmx load trigger. Shows a loading indicator and a CSS transition for the returned image.
+    tags:
+      - examples
+      - loading
+      - performance
+    keywords:
+      - hx-get
+      - hx-trigger
+      - load
+      - htmx-indicator
+      - htmx-settling
+      - CSS transition
+    concepts: []
+    category: tutorial
+    content_type: markdown
+    size: standard
+    grep_hint: null
+    headings: []
+    links_to: []
+    links_from: []
+    frontmatter: {}
+    stale: false
+    stale_since: null
+    last_indexed: "2026-12-16T09:58:17Z"
+  - id: htmx-docs:examples/infinite-scroll.md
+    source: htmx-docs
+    path: examples/infinite-scroll.md
+    title: Infinite Scroll
+    summary: Loads additional table rows automatically as the last row becomes visible, appending each response after its trigger row. Notes using intersect once for scrollable overflow containers instead of revealed.
+    tags:
+      - examples
+      - loading
+      - scrolling
+    keywords:
+      - hx-get
+      - hx-trigger
+      - revealed
+      - intersect once
+      - hx-swap
+      - afterend
+      - pagination
+    concepts: []
+    category: tutorial
+    content_type: markdown
+    size: standard
+    grep_hint: null
+    headings: []
+    links_to: []
+    links_from: []
+    frontmatter: {}
+    stale: false
+    stale_since: null
+    last_indexed: "2026-12-16T09:58:17Z"
+  - id: htmx-docs:examples/active-search.md
+    source: htmx-docs
+    path: examples/active-search.md
+    title: Active Search
+    summary: Demonstrates live contact search that submits as the user types, with debouncing, Enter and initial-load triggers, and an in-flight indicator.
+    tags:
+      - examples
+      - search
+      - forms
+      - htmx
+    keywords:
+      - hx-post
+      - hx-trigger
+      - delay:500ms
+      - changed
+      - hx-target
+      - hx-indicator
+      - KeyboardEvent
+      - contacts
+    concepts: []
+    category: tutorial
+    content_type: markdown
+    size: standard
+    grep_hint: null
+    headings: []
+    links_to: []
+    links_from: []
+    frontmatter: {}
+    stale: false
+    stale_since: null
+    last_indexed: "2026-12-16T09:58:17Z"
+  - id: htmx-docs:examples/inline-validation.md
+    source: htmx-docs
+    path: examples/inline-validation.md
+    title: Inline Validation
+    summary: Shows how to validate an email address asynchronously in a form and replace the input area with valid or error feedback. The example also styles validation states and explains targeting and swapping the field container.
+    tags:
+      - examples
+      - forms
+      - validation
+      - htmx
+    keywords:
+      - hx-post
+      - hx-target
+      - hx-swap
+      - outerHTML
+      - hx-indicator
+      - aria-invalid
+      - email
+      - error-message
+    concepts: []
+    category: tutorial
+    content_type: markdown
+    size: standard
+    grep_hint: null
+    headings: []
+    links_to: []
+    links_from: []
+    frontmatter: {}
+    stale: false
+    stale_since: null
+    last_indexed: "2026-12-16T09:58:17Z"
+  - id: htmx-docs:examples/bulk-update.md
+    source: htmx-docs
+    path: examples/bulk-update.md
+    title: Bulk Update
+    summary: Demonstrates submitting checked table rows together to activate or deactivate users, then announcing the result in a toast without re-rendering the table. Covers checkbox-managed state and accessible status messaging.
+    tags:
+      - examples
+      - forms
+      - tables
+      - htmx
+    keywords:
+      - hx-post
+      - hx-swap
+      - settle:3s
+      - hx-target
+      - checkbox
+      - output
+      - aria-live
+      - activate
+      - deactivate
+    concepts: []
+    category: tutorial
+    content_type: markdown
+    size: standard
+    grep_hint: null
+    headings: []
+    links_to: []
+    links_from: []
+    frontmatter: {}
+    stale: false
+    stale_since: null
+    last_indexed: "2026-12-16T09:58:17Z"
+  - id: htmx-docs:examples/update-other-content.md
+    source: htmx-docs
+    path: examples/update-other-content.md
+    title: Updating Other Content
+    summary: 'Explains four approaches to refreshing content elsewhere on the page after an action: expanding the target, out-of-band swaps, custom events, and path dependencies. It compares the tradeoffs and recommends choosing the simplest approach that fits the UI.'
+    tags:
+      - examples
+      - content-updates
+      - htmx
+      - hypermedia
+    keywords:
+      - hx-target
+      - hx-swap-oob
+      - HX-Trigger
+      - hx-trigger
+      - path-deps
+      - contacts
+      - custom events
+    concepts: []
+    category: guide
+    content_type: markdown
+    size: standard
+    grep_hint: null
+    headings:
+      - anchor: solution-1-expand-the-target-expand
+        title: 'Solution 1: Expand the Target {#expand}'
+      - anchor: solution-2-out-of-band-responses-oob
+        title: 'Solution 2: Out of Band Responses {#oob}'
+      - anchor: solution-3-triggering-events-events
+        title: 'Solution 3: Triggering Events {#events}'
+      - anchor: solution-4-using-the-path-dependencies-extension-path-deps
+        title: 'Solution 4: Using the Path Dependencies Extension {#path-deps}'
+      - anchor: which-should-i-use
+        title: Which should I use?
+    links_to: []
+    links_from: []
+    frontmatter: {}
+    stale: false
+    stale_since: null
+    last_indexed: "2026-12-16T09:58:17Z"
+  - id: htmx-docs:examples/progress-bar.md
+    source: htmx-docs
+    path: examples/progress-bar.md
+    title: Progress Bar
+    summary: Shows how to display a server-managed job's progress using periodic requests and a smoothly transitioning progress bar. It also demonstrates signaling job completion with an HX-Trigger response header and offering a restart action.
+    tags:
+      - examples
+      - progress
+      - polling
+      - htmx
+    keywords:
+      - hx-trigger
+      - every 600ms
+      - hx-get
+      - hx-post
+      - HX-Trigger
+      - aria-valuenow
+      - class-tools
+      - outerHTML
+    concepts: []
+    category: tutorial
+    content_type: markdown
+    size: standard
+    grep_hint: null
+    headings: []
+    links_to: []
+    links_from: []
+    frontmatter: {}
+    stale: false
+    stale_since: null
+    last_indexed: "2026-12-16T09:58:17Z"
+  - id: htmx-docs:examples/dialogs.md
+    source: htmx-docs
+    path: examples/dialogs.md
+    title: Dialogs
+    summary: Demonstrates prompting for user input and requesting confirmation before issuing an htmx request. The prompt value is sent in the HX-Prompt request header and can be returned in the response.
+    tags:
+      - examples
+      - dialogs
+      - forms
+      - htmx
+    keywords:
+      - hx-prompt
+      - hx-confirm
+      - HX-Prompt
+      - hx-post
+      - hx-target
+      - requestHeaders
+    concepts: []
+    category: tutorial
+    content_type: markdown
+    size: standard
+    grep_hint: null
+    headings: []
+    links_to: []
+    links_from: []
+    frontmatter: {}
+    stale: false
+    stale_since: null
+    last_indexed: "2026-12-16T09:58:17Z"
+  - id: htmx-docs:examples/modal-bootstrap.md
+    source: htmx-docs
+    path: examples/modal-bootstrap.md
+    title: Modal Dialogs in Bootstrap
+    summary: Shows how to load modal content with htmx and use Bootstrap's JavaScript to display it. The example places a modal container in the page and fills it with server-rendered modal markup.
+    tags:
+      - examples
+      - dialogs
+      - bootstrap
+      - htmx
+    keywords:
+      - hx-get
+      - hx-target
+      - data-bs-toggle
+      - data-bs-target
+      - Bootstrap
+      - modal-dialog
+      - modal-content
+    concepts: []
+    category: tutorial
+    content_type: markdown
+    size: standard
+    grep_hint: null
+    headings: []
+    links_to: []
+    links_from: []
+    frontmatter: {}
+    stale: false
+    stale_since: null
+    last_indexed: "2026-12-16T09:58:17Z"
+  - id: htmx-docs:examples/modal-uikit.md
+    source: htmx-docs
+    path: examples/modal-uikit.md
+    title: Modal Dialogs with UIKit
+    summary: Explains loading a UIKit modal dynamically with htmx and triggering its animations with Hyperscript. It also provides an equivalent JavaScript technique for opening and closing the dialog.
+    tags:
+      - examples
+      - dialogs
+      - uikit
+      - hyperscript
+    keywords:
+      - hx-get
+      - hx-target
+      - htmx:afterOnLoad
+      - uk-open
+      - Hyperscript
+      - UIKit
+      - setTimeout
+    concepts: []
+    category: tutorial
+    content_type: markdown
+    size: standard
+    grep_hint: null
+    headings: []
+    links_to: []
+    links_from: []
+    frontmatter: {}
+    stale: false
+    stale_since: null
+    last_indexed: "2026-12-16T09:58:17Z"
+  - id: htmx-docs:examples/modal-custom.md
+    source: htmx-docs
+    path: examples/modal-custom.md
+    title: Custom Modal Dialogs
+    summary: Walks through building a modal from scratch by appending server-provided markup to the body and using CSS animations for its presentation. Hyperscript handles dismissing the dialog after the close animation completes.
+    tags:
+      - examples
+      - dialogs
+      - css
+      - hyperscript
+    keywords:
+      - hx-get
+      - hx-swap
+      - beforeend
+      - animationend
+      - closeModal
+      - Hyperscript
+      - fadeIn
+      - zoomIn
+    concepts: []
+    category: tutorial
+    content_type: markdown
+    size: standard
+    grep_hint: null
+    headings:
+      - anchor: high-level-plan
+        title: High Level Plan
+      - anchor: main-page-html
+        title: Main Page HTML
+      - anchor: modal-html-fragment
+        title: Modal HTML Fragment
+      - anchor: custom-stylesheet
+        title: Custom Stylesheet
+    links_to: []
+    links_from: []
+    frontmatter: {}
+    stale: false
+    stale_since: null
+    last_indexed: "2026-12-16T09:58:17Z"
+  - id: htmx-docs:examples/tabs-hateoas.md
+    source: htmx-docs
+    path: examples/tabs-hateoas.md
+    title: Tabs (Using HATEOAS)
+    summary: Shows how to implement tabs by returning markup that represents both the tab content and current application state. The server marks the selected tab, keeping tab selection in hypermedia rather than client-side state.
+    tags:
+      - examples
+      - tabs
+      - hateoas
+      - hypermedia
+    keywords:
+      - hx-get
+      - hx-trigger
+      - load
+      - hx-target
+      - hx-swap
+      - aria-selected
+      - role=tab
+      - HATEOAS
+    concepts: []
+    category: tutorial
+    content_type: markdown
+    size: standard
+    grep_hint: null
+    headings:
+      - anchor: example-code-main-page
+        title: Example Code (Main Page)
+      - anchor: example-code-each-tab
+        title: Example Code (Each Tab)
+    links_to: []
+    links_from: []
+    frontmatter: {}
+    stale: false
+    stale_since: null
+    last_indexed: "2026-12-16T09:58:17Z"
+  - id: htmx-docs:examples/tabs-javascript.md
+    source: htmx-docs
+    path: examples/tabs-javascript.md
+    title: Tabs (Using JavaScript)
+    summary: Demonstrates loading tab panels with htmx while JavaScript updates the selected tab's styling and accessibility state. It contrasts this client-side selection approach with a HATEOAS-based alternative.
+    tags:
+      - examples
+      - tabs
+      - javascript
+      - htmx
+    keywords:
+      - hx-get
+      - hx-target
+      - hx-on
+      - htmx-after-on-load
+      - aria-selected
+      - classList
+      - tablist
+      - tabpanel
+    concepts: []
+    category: tutorial
+    content_type: markdown
+    size: standard
+    grep_hint: null
+    headings:
+      - anchor: example-code
+        title: Example Code
+    links_to: []
+    links_from: []
+    frontmatter: {}
+    stale: false
+    stale_since: null
+    last_indexed: "2026-12-16T09:58:17Z"
+  - id: htmx-docs:examples/sortable.md
+    source: htmx-docs
+    path: examples/sortable.md
+    title: Sortable
+    summary: Shows how to combine Sortable.js drag-and-drop ordering with htmx, posting item identifiers when a reorder ends. It also demonstrates disabling sorting during submission and re-enabling it after a swap.
+    tags:
+      - examples
+      - sortable
+      - drag-and-drop
+      - htmx
+    keywords:
+      - Sortable
+      - htmx.onLoad
+      - hx-post
+      - hx-trigger
+      - end
+      - htmx:afterSwap
+      - item
+      - ghostClass
+    concepts: []
+    category: tutorial
+    content_type: markdown
+    size: standard
+    grep_hint: null
+    headings: []
+    links_to: []
+    links_from: []
+    frontmatter: {}
+    stale: false
+    stale_since: null
+    last_indexed: "2026-12-16T09:58:17Z"
+  - id: htmx-docs:examples/animations.md
+    source: htmx-docs
+    path: examples/animations.md
+    title: Animations
+    summary: Covers CSS transitions and htmx swap lifecycle classes for animating changed, removed, and added content, as well as indicating requests in progress. It also demonstrates the class-tools extension and the View Transitions API.
+    tags:
+      - examples
+      - animations
+      - css
+      - htmx
+    keywords:
+      - CSS transitions
+      - htmx-swapping
+      - htmx-added
+      - htmx-settling
+      - htmx-request
+      - class-tools
+      - View Transitions API
+      - hx-swap
+    concepts: []
+    category: guide
+    content_type: markdown
+    size: standard
+    grep_hint: null
+    headings:
+      - anchor: basic-css-animations-basic
+        title: Basic CSS Animations {#basic}
+      - anchor: color-throb
+        title: Color Throb
+      - anchor: demo-throb-demo
+        title: Demo {#throb-demo}
+      - anchor: smooth-progress-bar
+        title: Smooth Progress Bar
+      - anchor: swap-transitions-swapping
+        title: Swap Transitions {#swapping}
+      - anchor: fade-out-on-swap
+        title: Fade Out On Swap
+      - anchor: demo-fade-swap-demo
+        title: Demo {#fade-swap-demo}
+      - anchor: settling-transitions-settling
+        title: Settling Transitions {#settling}
+      - anchor: fade-in-on-addition
+        title: Fade In On Addition
+      - anchor: demo-fade-settle-demo
+        title: Demo {#fade-settle-demo}
+      - anchor: request-in-flight-animation-request
+        title: Request In Flight Animation {#request}
+      - anchor: demo-request-demo
+        title: Demo {#request-demo}
+      - anchor: using-the-htmx-class-tools-extension
+        title: Using the htmx `class-tools` Extension
+      - anchor: demo-class-tools-demo
+        title: Demo {#class-tools-demo}
+      - anchor: using-the-view-transition-api-view-transitions
+        title: Using the View Transition API {#view-transitions}
+      - anchor: demo
+        title: Demo
+      - anchor: conclusion
+        title: Conclusion
+    links_to: []
+    links_from: []
+    frontmatter: {}
+    stale: false
+    stale_since: null
+    last_indexed: "2026-12-16T09:58:17Z"
+  - id: htmx-docs:examples/confirm.md
+    source: htmx-docs
+    path: examples/confirm.md
+    title: A Customized Confirmation UI
+    summary: Explains replacing the browser's default confirmation dialog with SweetAlert2, using either a custom event or the htmx:confirm event. The examples show how to prevent a request until confirmation and then issue it programmatically.
+    tags:
+      - examples
+      - dialogs
+      - confirmation
+      - javascript
+    keywords:
+      - hx-confirm
+      - htmx:confirm
+      - SweetAlert2
+      - htmx.trigger
+      - issueRequest
+      - preventDefault
+      - hx-trigger
+    concepts: []
+    category: tutorial
+    content_type: markdown
+    size: standard
+    grep_hint: null
+    headings:
+      - anchor: using-on-click-custom-event
+        title: Using on click+custom event
+      - anchor: vanilla-js-hx-confirm
+        title: Vanilla JS, hx-confirm
+    links_to: []
+    links_from: []
+    frontmatter: {}
+    stale: false
+    stale_since: null
+    last_indexed: "2026-12-16T09:58:17Z"
+  - id: htmx-docs:examples/file-upload.md
+    source: htmx-docs
+    path: examples/file-upload.md
+    title: File Upload
+    summary: Demonstrates uploading a file asynchronously with multipart form encoding and reporting transfer progress. It presents both a JavaScript event handler and a Hyperscript-based implementation.
+    tags:
+      - examples
+      - forms
+      - file-upload
+      - progress
+    keywords:
+      - hx-encoding
+      - multipart/form-data
+      - hx-post
+      - htmx:xhr:progress
+      - evt.detail.loaded
+      - evt.detail.total
+      - Hyperscript
+      - progress
+    concepts: []
+    category: tutorial
+    content_type: markdown
+    size: standard
+    grep_hint: null
+    headings: []
+    links_to: []
+    links_from: []
+    frontmatter: {}
+    stale: false
+    stale_since: null
+    last_indexed: "2026-12-16T09:58:17Z"
+  - id: htmx-docs:examples/file-upload-input.md
+    source: htmx-docs
+    path: examples/file-upload-input.md
+    title: Preserving File Inputs after Form Errors
+    summary: Explains how to retain a selected file when a server returns form validation errors, using hx-preserve or positioning the file input outside the swapped form. It describes associating an external input with a form using the form attribute.
+    tags:
+      - examples
+      - forms
+      - file-upload
+      - validation
+    keywords:
+      - hx-preserve
+      - hx-swap
+      - outerHTML
+      - multipart/form-data
+      - form attribute
+      - binaryFile
+      - error handling
+    concepts: []
+    category: guide
+    content_type: markdown
+    size: standard
+    grep_hint: null
+    headings: []
+    links_to: []
+    links_from: []
+    frontmatter: {}
+    stale: false
+    stale_since: null
+    last_indexed: "2026-12-16T09:58:17Z"
+  - id: htmx-docs:examples/async-auth.md
+    source: htmx-docs
+    path: examples/async-auth.md
+    title: Async Authentication
+    summary: Shows how to delay htmx requests until an asynchronous authentication promise supplies a token, then attach that token to outgoing requests. It uses htmx:confirm to gate requests and htmx:configRequest to set a header.
+    tags:
+      - examples
+      - authentication
+      - javascript
+      - htmx
+    keywords:
+      - htmx:confirm
+      - htmx:configRequest
+      - issueRequest
+      - AUTH
+      - authToken
+      - Promise
+      - preventDefault
+    concepts: []
+    category: tutorial
+    content_type: markdown
+    size: standard
+    grep_hint: null
+    headings: []
+    links_to: []
+    links_from: []
+    frontmatter: {}
+    stale: false
+    stale_since: null
+    last_indexed: "2026-12-16T09:58:17Z"
+  - id: htmx-docs:examples/keyboard-shortcuts.md
+    source: htmx-docs
+    path: examples/keyboard-shortcuts.md
+    title: Keyboard Shortcuts
+    summary: Demonstrates triggering an htmx request from a global keyboard shortcut as well as from a button click. The keyup event is filtered for a specific key combination and listened for on the body.
+    tags:
+      - examples
+      - keyboard
+      - events
+      - htmx
+    keywords:
+      - hx-trigger
+      - keyup
+      - altKey
+      - shiftKey
+      - KeyboardEvent
+      - from:body
+      - hx-post
+    concepts: []
+    category: tutorial
+    content_type: markdown
+    size: standard
+    grep_hint: null
+    headings: []
+    links_to: []
+    links_from: []
+    frontmatter: {}
+    stale: false
+    stale_since: null
+    last_indexed: "2026-12-16T09:58:17Z"
+  - id: htmx-docs:examples/value-select.md
+    source: htmx-docs
+    path: examples/value-select.md
+    title: Cascading Selects
+    summary: Shows how to populate a model select based on the make chosen in another select. The selected make triggers a request whose returned option elements replace the model choices.
+    tags:
+      - examples
+      - forms
+      - select
+      - htmx
+    keywords:
+      - hx-get
+      - hx-target
+      - hx-indicator
+      - models
+      - make
+      - option
+      - findMake
+    concepts: []
+    category: tutorial
+    content_type: markdown
+    size: standard
+    grep_hint: null
+    headings: []
+    links_to: []
+    links_from: []
+    frontmatter: {}
+    stale: false
+    stale_since: null
+    last_indexed: "2026-12-16T09:58:17Z"
+  - id: htmx-docs:examples/web-components.md
+    source: htmx-docs
+    path: examples/web-components.md
+    title: Web Components
+    summary: Explains how to make htmx process elements inside a web component's shadow DOM and how selector scope behaves there. It introduces host and global selector options for accessing component or document content.
+    tags:
+      - examples
+      - web-components
+      - shadow-dom
+      - htmx
+    keywords:
+      - customElements.define
+      - attachShadow
+      - htmx.process
+      - shadow DOM
+      - host
+      - global
+      - hx-target
+    concepts: []
+    category: guide
+    content_type: markdown
+    size: standard
+    grep_hint: null
+    headings: []
+    links_to: []
+    links_from: []
+    frontmatter: {}
+    stale: false
+    stale_since: null
+    last_indexed: "2026-12-16T09:58:17Z"
+  - id: htmx-docs:examples/reset-user-input.md
+    source: htmx-docs
+    path: examples/reset-user-input.md
+    title: Reset user input
+    summary: Shows how to reset form fields after a successful request using hx-on and the afterRequest event. It also demonstrates resetting a standalone input explicitly with hx-include.
+    tags:
+      - examples
+      - forms
+      - events
+      - htmx
+    keywords:
+      - hx-on
+      - afterRequest
+      - event.detail.successful
+      - reset()
+      - hx-include
+      - hx-post
+      - hx-swap
+    concepts: []
+    category: tutorial
+    content_type: markdown
+    size: standard
+    grep_hint: null
+    headings: []
+    links_to: []
+    links_from: []
+    frontmatter: {}
+    stale: false
+    stale_since: null
+    last_indexed: "2026-12-16T09:58:17Z"
+  - id: htmx-docs:essays/hypermedia-driven-applications.md
+    source: htmx-docs
+    path: essays/hypermedia-driven-applications.md
+    title: Hypermedia-Driven Applications
+    summary: Introduces the Hypermedia-Driven Application architecture as a synthesis of multi-page and single-page applications. It describes declarative HTML interactions, server responses in hypermedia, and scripting as an optional enhancement.
+    tags:
+      - essays
+      - hypermedia
+      - architecture
+      - htmx
+    keywords:
+      - HDA
+      - MPA
+      - SPA
+      - HATEOAS
+      - REST
+      - Code-On-Demand
+      - hyperscript
+      - AlpineJS
+    concepts: []
+    category: guide
+    content_type: markdown
+    size: standard
+    grep_hint: null
+    headings:
+      - anchor: genesis
+        title: Genesis
+      - anchor: the-hypermedia-driven-application-architecture
+        title: The Hypermedia-Driven Application Architecture
+      - anchor: an-example-hda-fragment
+        title: An Example HDA fragment
+      - anchor: scripting-in-an-hda
+        title: Scripting In An HDA
+      - anchor: hda-style-libraries
+        title: HDA-style libraries
+      - anchor: conclusion
+        title: Conclusion
+    links_to: []
+    links_from: []
+    frontmatter: {}
+    stale: false
+    stale_since: null
+    last_indexed: "2026-12-16T09:58:17Z"
+  - id: htmx-docs:essays/hateoas.md
+    source: htmx-docs
+    path: essays/hateoas.md
+    title: HATEOAS
+    summary: Explains Hypermedia as the Engine of Application State through HTML examples, showing how server-provided links and forms expose available actions as resource state changes. It contrasts this self-describing interaction model with JSON APIs that rely on out-of-band client knowledge.
+    tags:
+      - essays
+      - hateoas
+      - rest
+      - hypermedia
+    keywords:
+      - HATEOAS
+      - REST
+      - hypermedia controls
+      - uniform interface
+      - HTML
+      - JSON
+      - Richardson Maturity Model
+      - links
+    concepts: []
+    category: guide
+    content_type: markdown
+    size: standard
+    grep_hint: null
+    headings:
+      - anchor: preface-hateoas-mdash-an-alternative-explanation
+        title: 'Preface: _HATEOAS &mdash; An Alternative Explanation_'
+      - anchor: example
+        title: Example
+      - anchor: origins
+        title: Origins
+      - anchor: hateoas-and-json
+        title: HATEOAS and JSON
+    links_to: []
+    links_from: []
+    frontmatter: {}
+    stale: false
+    stale_since: null
+    last_indexed: "2026-12-16T09:58:17Z"
+  - id: htmx-docs:essays/hypermedia-apis-vs-data-apis.md
+    source: htmx-docs
+    path: essays/hypermedia-apis-vs-data-apis.md
+    title: Hypermedia APIs vs. Data APIs
+    summary: Compares the design needs of hypermedia APIs and data APIs, including their different approaches to change, versioning, and consumers. It illustrates how UI-driven endpoints can support hypermedia needs while data APIs prioritize stable machine consumption.
+    tags:
+      - essays
+      - apis
+      - hypermedia
+      - architecture
+    keywords:
+      - hypermedia API
+      - data API
+      - HTML
+      - JSON
+      - REST
+      - API churn
+      - versioning
+      - htmx
+    concepts: []
+    category: guide
+    content_type: markdown
+    size: standard
+    grep_hint: null
+    headings:
+      - anchor: apis-today
+        title: APIs Today
+      - anchor: designing-a-hypermedia-api
+        title: Designing a Hypermedia API
+      - anchor: api-churn
+        title: API Churn
+      - anchor: conclusion
+        title: Conclusion
+    links_to: []
+    links_from: []
+    frontmatter: {}
+    stale: false
+    stale_since: null
+    last_indexed: "2026-12-16T09:58:17Z"
+  - id: htmx-docs:essays/does-hypermedia-scale.md
+    source: htmx-docs
+    path: essays/does-hypermedia-scale.md
+    title: Does Hypermedia Scale?
+    summary: Examines whether hypermedia-driven applications scale across system nodes, performance, feature count and complexity, and team size. It argues that performance and feature scaling are often strong, while deep client-side features and very large teams introduce caveats.
+    tags:
+      - essays
+      - hypermedia
+      - scaling
+      - architecture
+    keywords:
+      - HDA
+      - statelessness
+      - horizontal scaling
+      - caching
+      - endpoints
+      - feature independence
+      - client-side features
+      - team size
+    concepts: []
+    category: guide
+    content_type: markdown
+    size: standard
+    grep_hint: null
+    headings:
+      - anchor: scaling
+        title: Scaling
+      - anchor: scaling-nodes-in-general
+        title: Scaling Nodes In General
+      - anchor: scaling-application-performance
+        title: Scaling Application Performance
+      - anchor: scaling-with-of-features
+        title: 'Scaling With # Of Features'
+      - anchor: scaling-with-complexity-of-features
+        title: Scaling With Complexity Of Features
+      - anchor: scaling-the-team
+        title: Scaling The Team
+      - anchor: conclusion
+        title: Conclusion
+    links_to: []
+    links_from: []
+    frontmatter: {}
+    stale: false
+    stale_since: null
+    last_indexed: "2026-12-16T09:58:17Z"
+  - id: htmx-docs:essays/when-to-use-hypermedia.md
+    source: htmx-docs
+    path: essays/when-to-use-hypermedia.md
+    title: When Should You Use Hypermedia?
+    summary: Discusses where hypermedia is a good fit, including text- and image-oriented, CRUD, and nested interfaces, and where it is less suitable, such as offline or highly dynamic client-side interactions. It recommends a pragmatic transitional approach that combines techniques where appropriate.
+    tags:
+      - essays
+      - hypermedia
+      - architecture
+      - application-design
+    keywords:
+      - CRUD
+      - Transitional Applications
+      - deep links
+      - offline functionality
+      - UI interdependencies
+      - server-side rendering
+      - htmx
+      - SPA
+    concepts: []
+    category: guide
+    content_type: markdown
+    size: standard
+    grep_hint: null
+    headings:
+      - anchor: transitional-applications-hypermedia
+        title: Transitional Applications & Hypermedia
+      - anchor: hypermedia-a-good-fit-if
+        title: 'Hypermedia: A Good Fit If...'
+      - anchor: if-your-ui-is-mostly-text-images
+        title: _...If your UI is mostly text & images_
+      - anchor: if-your-ui-is-crud-y
+        title: _...If your UI is CRUD-y_
+      - anchor: if-your-ui-is-nested-with-updates-mostly-taking-place-within-well-defined-blocks
+        title: _...If your UI is "nested", with updates mostly taking place within well-defined blocks_
+      - anchor: a-side-node-ui-driven-hypermedia-apis
+        title: 'A Side Node: UI Driven Hypermedia APIs'
+      - anchor: if-you-need-deep-links-good-first-render-performance
+        title: _...If you need "deep links" & good first-render performance_
+      - anchor: hypermedia-not-a-good-fit-if
+        title: 'Hypermedia: Not A Good Fit If...'
+      - anchor: if-your-ui-has-many-dynamic-interdependencies
+        title: _...If your UI has many, dynamic interdependencies_
+      - anchor: if-you-require-offline-functionality
+        title: _...If you require offline functionality_
+      - anchor: if-your-ui-state-is-updated-extremely-frequently
+        title: _...If your UI state is updated extremely frequently_
+      - anchor: if-you-want-integrated-copy-paste-components
+        title: _...If you want integrated copy & paste components_
+      - anchor: if-your-team-is-not-on-board
+        title: _...If your team is not on board_
+      - anchor: conclusion
+        title: Conclusion
+    links_to: []
+    links_from: []
+    frontmatter: {}
+    stale: false
+    stale_since: null
+    last_indexed: "2026-12-16T09:58:17Z"
+  - id: htmx-docs:essays/hypermedia-clients.md
+    source: htmx-docs
+    path: essays/hypermedia-clients.md
+    title: Hypermedia Clients
+    summary: Explains why a hypermedia API needs an appropriate client to interpret and present its responses, and why adding links to JSON alone does not create a complete REST system. It argues that browsers are practical, capable hypermedia clients and discusses the complexity of building alternatives.
+    tags:
+      - essays
+      - hypermedia
+      - clients
+      - rest
+    keywords:
+      - hypermedia client
+      - uniform interface
+      - JSON
+      - presentation information
+      - REST
+      - HTML
+      - browser
+      - Hyperview
+    concepts: []
+    category: guide
+    content_type: markdown
+    size: standard
+    grep_hint: null
+    headings:
+      - anchor: hypermedia-clients-presentation-information
+        title: Hypermedia Clients & Presentation Information
+      - anchor: pushing-our-json-api-further
+        title: Pushing Our JSON API Further
+      - anchor: inefficient-representations
+        title: '"Inefficient" Representations'
+      - anchor: building-hypermedia-clients
+        title: Building Hypermedia Clients
+      - anchor: hyperview
+        title: Hyperview
+      - anchor: conclusion
+        title: Conclusion
+    links_to: []
+    links_from: []
+    frontmatter: {}
+    stale: false
+    stale_since: null
+    last_indexed: "2026-12-16T09:58:17Z"
+  - id: htmx-docs:essays/splitting-your-apis.md
+    source: htmx-docs
+    path: essays/splitting-your-apis.md
+    title: 'Splitting Your Data &amp; Application APIs: Going Further'
+    summary: Argues that separating general-purpose data APIs from application APIs is only a first step; application APIs can also use HTML hypermedia to serve evolving UI needs. It describes how htmx and server-rendered endpoints can reduce concerns about API churn while retaining a stable data API.
+    tags:
+      - essays
+      - apis
+      - hypermedia
+      - architecture
+    keywords:
+      - Data/App API Impedance Mismatch
+      - application API
+      - data API
+      - HTML
+      - JSON
+      - HATEOAS
+      - API churn
+      - htmx
+    concepts: []
+    category: guide
+    content_type: markdown
+    size: standard
+    grep_hint: null
+    headings:
+      - anchor: the-problem
+        title: The Problem
+      - anchor: right-about-what-s-wrong
+        title: Right about What's Wrong
+      - anchor: wrong-about-what-s-right
+        title: Wrong about What's Right
+      - anchor: in-conclusion
+        title: In Conclusion
+    links_to: []
+    links_from: []
+    frontmatter: {}
+    stale: false
+    stale_since: null
+    last_indexed: "2026-12-16T09:58:17Z"
+  - id: htmx-docs:essays/rest-explained.md
+    source: htmx-docs
+    path: essays/rest-explained.md
+    title: REST - Explained For Beginners
+    summary: Introduces REST by summarizing key ideas from Roy Fielding's dissertation, including client-server architecture, statelessness, caching, and the uniform interface. It explains resources, representations, self-descriptive messages, and HATEOAS using accessible HTML examples.
+    tags:
+      - essays
+      - rest
+      - hypermedia
+      - architecture
+    keywords:
+      - REST
+      - Uniform Interface
+      - HATEOAS
+      - stateless
+      - caching
+      - resources
+      - representations
+      - Roy Fielding
+    concepts: []
+    category: guide
+    content_type: markdown
+    size: standard
+    grep_hint: null
+    headings:
+      - anchor: overview
+        title: Overview
+      - anchor: section-5-1-deriving-rest
+        title: Section 5.1 Deriving Rest
+      - anchor: client-server-https-www-ics-uci-edu-fielding-pubs-dissertation-rest-arch-style-htm-sec-5-1-2
+        title: '[Client Server](https://www.ics.uci.edu/~fielding/pubs/dissertation/rest_arch_style.htm#sec_5_1_2)'
+      - anchor: stateless-https-www-ics-uci-edu-fielding-pubs-dissertation-rest-arch-style-htm-sec-5-1-3
+        title: '[Stateless](https://www.ics.uci.edu/~fielding/pubs/dissertation/rest_arch_style.htm#sec_5_1_3)'
+      - anchor: cache-https-www-ics-uci-edu-fielding-pubs-dissertation-rest-arch-style-htm-sec-5-1-4
+        title: '[Cache](https://www.ics.uci.edu/~fielding/pubs/dissertation/rest_arch_style.htm#sec_5_1_4)'
+      - anchor: uniform-interface-https-www-ics-uci-edu-fielding-pubs-dissertation-rest-arch-style-htm-sec-5-1-5
+        title: '[Uniform Interface](https://www.ics.uci.edu/~fielding/pubs/dissertation/rest_arch_style.htm#sec_5_1_5)'
+      - anchor: identification-of-resources
+        title: Identification of Resources
+      - anchor: manipulation-of-resources-through-representations
+        title: Manipulation of Resources Through Representations
+      - anchor: self-descriptive-messages
+        title: Self Descriptive Messages
+      - anchor: hypermedia-as-the-engine-of-application-state-hateoas
+        title: Hypermedia As The Engine of Application State (HATEOAS)
+      - anchor: uniform-interface-summary
+        title: Uniform Interface Summary
+      - anchor: layered-system-https-www-ics-uci-edu-fielding-pubs-dissertation-rest-arch-style-htm-sec-5-1-6
+        title: '[Layered System](https://www.ics.uci.edu/~fielding/pubs/dissertation/rest_arch_style.htm#sec_5_1_6)'
+      - anchor: code-on-demand-https-www-ics-uci-edu-fielding-pubs-dissertation-rest-arch-style-htm-sec-5-1-7
+        title: '[Code-On-Demand](https://www.ics.uci.edu/~fielding/pubs/dissertation/rest_arch_style.htm#sec_5_1_7)'
+      - anchor: section-5-2-rest-architectural-elements-https-www-ics-uci-edu-fielding-pubs-dissertation-rest-arch-style-htm-sec-5-2
+        title: Section 5.2 - [REST Architectural Elements](https://www.ics.uci.edu/~fielding/pubs/dissertation/rest_arch_style.htm#sec_5_2)
+      - anchor: section-5-2-1-resources-and-resource-identifiers-https-www-ics-uci-edu-fielding-pubs-dissertation-rest-arch-style-htm-sec-5-2
+        title: Section 5.2.1 - [Resources and Resource Identifiers](https://www.ics.uci.edu/~fielding/pubs/dissertation/rest_arch_style.htm#sec_5_2)
+      - anchor: section-5-2-1-representations-https-www-ics-uci-edu-fielding-pubs-dissertation-rest-arch-style-htm-sec-5-2
+        title: Section 5.2.1 - [Representations](https://www.ics.uci.edu/~fielding/pubs/dissertation/rest_arch_style.htm#sec_5_2)
+      - anchor: section-5-3-rest-architectural-views-https-www-ics-uci-edu-fielding-pubs-dissertation-rest-arch-style-htm-sec-5-3
+        title: Section 5.3 - [REST Architectural Views](https://www.ics.uci.edu/~fielding/pubs/dissertation/rest_arch_style.htm#sec_5_3)
+      - anchor: sections-5-4-https-www-ics-uci-edu-fielding-pubs-dissertation-rest-arch-style-htm-sec-5-4-5-5-https-www-ics-uci-edu-fielding-pubs-dissertation-rest-arch-style-htm-sec-5-5-related-work-summary
+        title: '[Sections 5.4](https://www.ics.uci.edu/~fielding/pubs/dissertation/rest_arch_style.htm#sec_5_4) & [5.5](https://www.ics.uci.edu/~fielding/pubs/dissertation/rest_arch_style.htm#sec_5_5) - Related Work & Summary'
+      - anchor: summary
+        title: Summary
+    links_to: []
+    links_from: []
+    frontmatter: {}
+    stale: false
+    stale_since: null
+    last_indexed: "2026-12-16T09:58:17Z"
+  - id: htmx-docs:essays/how-did-rest-come-to-mean-the-opposite-of-rest.md
+    source: htmx-docs
+    path: essays/how-did-rest-come-to-mean-the-opposite-of-rest.md
+    title: How Did REST Come To Mean The Opposite of REST?
+    summary: Traces how REST came to be commonly associated with HTTP-and-JSON APIs despite its original hypermedia-centered architectural constraints. It recounts the influence of XML-RPC, AJAX, the Richardson Maturity Model, and SPAs, and distinguishes RESTful hypermedia systems from RPC-style APIs.
+    tags:
+      - essays
+      - rest
+      - apis
+      - hypermedia
+    keywords:
+      - REST
+      - RESTless
+      - HATEOAS
+      - uniform interface
+      - JSON
+      - XML-RPC
+      - AJAX
+      - Richardson Maturity Model
+    concepts: []
+    category: guide
+    content_type: markdown
+    size: standard
+    grep_hint: null
+    headings:
+      - anchor: tapping-the-sign
+        title: Tapping The Sign
+      - anchor: where-did-rest-come-from
+        title: Where Did REST Come From?
+      - anchor: the-crux-of-rest-the-uniform-interface-hateoas
+        title: 'The Crux of REST: The Uniform Interface & HATEOAS'
+      - anchor: an-html-response
+        title: An HTML Response
+      - anchor: a-json-response
+        title: A JSON Response
+      - anchor: inventor-restful-apis-must-be-hypermedia-driven
+        title: 'Inventor: RESTful APIs Must Be Hypermedia Driven'
+      - anchor: industry-lol-no-restful-apis-are-json
+        title: 'Industry: Lol, No, RESTful APIs Are JSON'
+      - anchor: how-rest-came-to-mean-restless
+        title: How "REST" came to mean "RESTless"
+      - anchor: maybe-rest-can-work-for-web-services
+        title: Maybe REST can work for Web Services?
+      - anchor: formalizing-rest-apis
+        title: Formalizing REST APIs
+      - anchor: rest-wins-kinda
+        title: '"REST" Wins, Kinda...'
+      - anchor: the-rest-wars
+        title: The REST Wars
+      - anchor: the-state-of-rest-today
+        title: The State of REST Today
+      - anchor: ok-what-can-we-do-about-this-situation
+        title: OK, What Can We Do About This Situation?
+    links_to: []
+    links_from: []
+    frontmatter: {}
+    stale: false
+    stale_since: null
+    last_indexed: "2026-12-16T09:58:17Z"
+  - id: htmx-docs:essays/rest-copypasta.md
+    source: htmx-docs
+    path: essays/rest-copypasta.md
+    title: REST Copypasta
+    summary: Offers humorous ready-to-copy critiques distinguishing REST architecture from JSON/RPC APIs, emphasizing hypermedia and the Web.
+    tags:
+      - rest
+      - hypermedia
+      - json-api
+    keywords:
+      - REST
+      - JSON/RPC
+      - hypermedia
+      - Roy Fielding
+      - Swagger
+      - clipboard
+    concepts: []
+    category: guide
+    content_type: markdown
+    size: standard
+    grep_hint: null
+    headings:
+      - anchor: rest-copy-pastas
+        title: REST copy-pastas
+      - anchor: ackshually
+        title: Ackshually...
+      - anchor: l-t-th-tr-r
+        title: l໐, t໐ thē ¢໐ຖtrคrฯ
+    links_to: []
+    links_from: []
+    frontmatter: {}
+    stale: false
+    stale_since: null
+    last_indexed: "2026-12-16T09:58:17Z"
+  - id: htmx-docs:essays/mvc.md
+    source: htmx-docs
+    path: essays/mvc.md
+    title: Model/View/Controller (MVC)
+    summary: Introduces the MVC pattern and shows how server-side models, views, and thin controllers can support separate HTML and JSON APIs while reusing domain logic.
+    tags:
+      - mvc
+      - architecture
+      - server-side-rendering
+      - api-design
+    keywords:
+      - Model
+      - View
+      - Controller
+      - Flask
+      - Contact.all
+      - render_template
+      - jsonify
+    concepts: []
+    category: guide
+    content_type: markdown
+    size: standard
+    grep_hint: null
+    headings:
+      - anchor: an-mvc-intro
+        title: An MVC Intro
+      - anchor: fat-model-skinny-controller
+        title: Fat Model/Skinny Controller
+      - anchor: an-mvc-style-web-application
+        title: An MVC-Style Web Application
+      - anchor: creating-a-json-data-api-controller
+        title: Creating A JSON Data API Controller
+      - anchor: but-you-are-duplicating-code
+        title: But You Are Duplicating Code!
+      - anchor: rate-limiting-our-json-api
+        title: Rate Limiting Our JSON API
+      - anchor: adding-a-graph-to-our-web-application
+        title: Adding A Graph To Our Web Application
+      - anchor: mvc-frameworks
+        title: MVC Frameworks
+      - anchor: conclusion
+        title: Conclusion
+    links_to: []
+    links_from: []
+    frontmatter: {}
+    stale: false
+    stale_since: null
+    last_indexed: "2026-12-16T09:58:17Z"
+  - id: htmx-docs:essays/locality-of-behaviour.md
+    source: htmx-docs
+    path: essays/locality-of-behaviour.md
+    title: Locality of Behaviour (LoB)
+    summary: Explains locality of behaviour as a design principle for making code behavior clear at its point of use, and examines tradeoffs with DRY and separation of concerns.
+    tags:
+      - locality-of-behaviour
+      - software-design
+      - maintainability
+    keywords:
+      - LoB
+      - DRY
+      - SoC
+      - hx-get
+      - jQuery
+      - DOM
+      - spooky action at a distance
+    concepts: []
+    category: guide
+    content_type: markdown
+    size: standard
+    grep_hint: null
+    headings:
+      - anchor: the-lob-principle
+        title: The LoB Principle
+      - anchor: discussion
+        title: Discussion
+      - anchor: surfacing-behaviour-vs-inlining-implementation
+        title: Surfacing Behaviour vs. Inlining Implementation
+      - anchor: conflict-with-other-development-principles
+        title: Conflict With Other Development Principles
+      - anchor: conclusion
+        title: Conclusion
+    links_to: []
+    links_from: []
+    frontmatter: {}
+    stale: false
+    stale_since: null
+    last_indexed: "2026-12-16T09:58:17Z"
+  - id: htmx-docs:essays/complexity-budget.md
+    source: htmx-docs
+    path: essays/complexity-budget.md
+    title: Complexity Budget
+    summary: Discusses how software teams allocate and manage application complexity, including ways architectural interventions can inadvertently increase it.
+    tags:
+      - software-architecture
+      - complexity
+      - decision-making
+    keywords:
+      - complexity budget
+      - OSGi
+      - factoring
+      - KISS
+      - Chesterton's Fence
+      - development velocity
+    concepts: []
+    category: guide
+    content_type: markdown
+    size: standard
+    grep_hint: null
+    headings:
+      - anchor: complexity-growth
+        title: Complexity Growth
+      - anchor: spending-your-complexity-budget-wisely
+        title: Spending Your Complexity Budget Wisely
+      - anchor: a-final-note
+        title: A Final Note
+    links_to: []
+    links_from: []
+    frontmatter: {}
+    stale: false
+    stale_since: null
+    last_indexed: "2026-12-16T09:58:17Z"
+  - id: htmx-docs:essays/spa-alternative.md
+    source: htmx-docs
+    path: essays/spa-alternative.md
+    title: SPA Alternative
+    summary: Presents HTML-centric development as an alternative to SPA architectures, describing how hypermedia and htmx can add interactivity while retaining web conventions.
+    tags:
+      - hypermedia
+      - spa
+      - html
+      - architecture
+    keywords:
+      - SPA
+      - HTML-centric
+      - htmx
+      - REST
+      - HATEOAS
+      - HTTP methods
+      - caching
+    concepts: []
+    category: guide
+    content_type: markdown
+    size: standard
+    grep_hint: null
+    headings:
+      - anchor: an-alternative
+        title: An Alternative
+      - anchor: html-centric-development
+        title: HTML-Centric Development
+      - anchor: html-the-bad-parts
+        title: 'HTML: The Bad Parts'
+      - anchor: being-brave-technically
+        title: Being Brave, Technically
+    links_to: []
+    links_from: []
+    frontmatter: {}
+    stale: false
+    stale_since: null
+    last_indexed: "2026-12-16T09:58:17Z"
+  - id: htmx-docs:essays/is-htmx-another-javascript-framework.md
+    source: htmx-docs
+    path: essays/is-htmx-another-javascript-framework.md
+    title: Is htmx Just Another JavaScript Framework?
+    summary: Examines whether htmx should be considered a framework and how its HTML-first approach, browser compatibility, and narrow scope distinguish it from JavaScript UI frameworks.
+    tags:
+      - htmx
+      - javascript
+      - frameworks
+      - html
+    keywords:
+      - hx-post
+      - hx-target
+      - request headers
+      - DOM
+      - zero-dependency
+      - HTML
+      - React
+      - NextJS
+    concepts: []
+    category: guide
+    content_type: markdown
+    size: standard
+    grep_hint: null
+    headings:
+      - anchor: the-difference-between-a-library-and-a-framework
+        title: The difference between a library and a framework
+      - anchor: htmx-is-usually-a-framework
+        title: htmx is (usually) a framework
+      - anchor: htmx-is-for-writing-html
+        title: htmx is for writing HTML
+    links_to: []
+    links_from: []
+    frontmatter: {}
+    stale: false
+    stale_since: null
+    last_indexed: "2026-12-16T09:58:17Z"
+  - id: htmx-docs:essays/no-build-step.md
+    source: htmx-docs
+    path: essays/no-build-step.md
+    title: Why htmx Does Not Have a Build Step
+    summary: Explains the benefits and costs of writing htmx as plain JavaScript without a conventional build step, including maintainability, debugging, static types, and browser support.
+    tags:
+      - htmx
+      - javascript
+      - build-tools
+      - dependencies
+    keywords:
+      - TypeScript
+      - JavaScript
+      - source maps
+      - ES6
+      - IE11
+      - JSDoc
+      - UMD
+    concepts: []
+    category: guide
+    content_type: markdown
+    size: standard
+    grep_hint: null
+    headings:
+      - anchor: write-once-run-forever
+        title: Write Once, Run Forever
+      - anchor: developer-experience
+        title: Developer Experience
+      - anchor: enforced-clarity
+        title: Enforced Clarity
+      - anchor: costs
+        title: Costs
+      - anchor: no-static-types
+        title: No static types
+      - anchor: no-es6
+        title: No ES6
+      - anchor: no-modules-in-core
+        title: No modules in core
+      - anchor: final-thoughts
+        title: Final Thoughts
+    links_to: []
+    links_from: []
+    frontmatter: {}
+    stale: false
+    stale_since: null
+    last_indexed: "2026-12-16T09:58:17Z"
+  - id: htmx-docs:essays/hypermedia-friendly-scripting.md
+    source: htmx-docs
+    path: essays/hypermedia-friendly-scripting.md
+    title: Hypermedia-Friendly Scripting
+    summary: Sets out practices for adding JavaScript to hypermedia-driven applications while preserving HATEOAS, including suitable client-side state, events, and isolated islands.
+    tags:
+      - hypermedia
+      - javascript
+      - hateoas
+      - scripting
+    keywords:
+      - HATEOAS
+      - fetch()
+      - XMLHttpRequest
+      - hx-trigger
+      - Sortable.js
+      - custom events
+      - islands
+    concepts: []
+    category: guide
+    content_type: markdown
+    size: standard
+    grep_hint: null
+    headings:
+      - anchor: scripting-the-web-scripting-and-the-web
+        title: Scripting & The Web {#scripting_and_the_web}
+      - anchor: the-prime-directive-prime-directive
+        title: The Prime Directive {#prime_directive}
+      - anchor: state
+        title: State
+      - anchor: events
+        title: Events
+      - anchor: islands
+        title: Islands
+      - anchor: inline-scripts-inline
+        title: Inline Scripts {#inline}
+      - anchor: pragmatism
+        title: Pragmatism
+    links_to: []
+    links_from: []
+    frontmatter: {}
+    stale: false
+    stale_since: null
+    last_indexed: "2026-12-16T09:58:17Z"
+  - id: htmx-docs:essays/two-approaches-to-decoupling.md
+    source: htmx-docs
+    path: essays/two-approaches-to-decoupling.md
+    title: Two Approaches To Decoupling
+    summary: Compares application-level decoupling through JSON APIs with network-level decoupling through REST and hypermedia, explaining their different change and compatibility tradeoffs.
+    tags:
+      - api-design
+      - decoupling
+      - rest
+      - hypermedia
+    keywords:
+      - JSON Data API
+      - GraphQL
+      - HATEOAS
+      - Uniform Interface
+      - HTTP
+      - hypermedia controls
+      - API versioning
+    concepts: []
+    category: guide
+    content_type: markdown
+    size: standard
+    grep_hint: null
+    headings:
+      - anchor: coupling
+        title: Coupling
+      - anchor: json-data-apis-application-level-decoupling
+        title: JSON Data APIs - Application Level Decoupling
+      - anchor: decoupling-via-a-json-api-in-practice
+        title: Decoupling Via A JSON API In Practice
+      - anchor: a-solution-graphql
+        title: 'A Solution: GraphQL'
+      - anchor: another-solution-splitting-your-application-general-data-apis
+        title: 'Another Solution: Splitting Your Application & General Data APIs'
+      - anchor: hypermedia-network-architecture-decoupling
+        title: Hypermedia - Network Architecture Decoupling
+      - anchor: rest-the-uniform-interface
+        title: REST & The Uniform Interface
+      - anchor: decoupling-via-hypermedia-in-practice
+        title: Decoupling Via Hypermedia In Practice
+      - anchor: but-that-s-a-terrible-data-api
+        title: But That's A Terrible (Data) API!
+      - anchor: conclusion
+        title: Conclusion
+    links_to: []
+    links_from: []
+    frontmatter: {}
+    stale: false
+    stale_since: null
+    last_indexed: "2026-12-16T09:58:17Z"
+  - id: htmx-docs:essays/a-real-world-react-to-htmx-port.md
+    source: htmx-docs
+    path: essays/a-real-world-react-to-htmx-port.md
+    title: A Real World React -> htmx Port
+    summary: Summarizes Contexte's migration from a React interface to Django templates and htmx, reporting changes in code size, dependencies, performance, and team workflow.
+    tags:
+      - case-study
+      - migration
+      - react
+      - django
+      - htmx
+    keywords:
+      - Contexte
+      - Django
+      - React
+      - htmx
+      - LOC
+      - build time
+      - time-to-interactive
+    concepts: []
+    category: guide
+    content_type: markdown
+    size: standard
+    grep_hint: null
+    headings:
+      - anchor: video
+        title: Video
+      - anchor: executive-summary
+        title: Executive Summary
+      - anchor: analysis
+        title: Analysis
+      - anchor: dev-team-makeup
+        title: Dev Team Makeup
+      - anchor: slides
+        title: Slides
+    links_to: []
+    links_from: []
+    frontmatter: {}
+    stale: false
+    stale_since: null
+    last_indexed: "2026-12-16T09:58:17Z"
+  - id: htmx-docs:essays/another-real-world-react-to-htmx-port.md
+    source: htmx-docs
+    path: essays/another-real-world-react-to-htmx-port.md
+    title: Another Real World React -> htmx Port
+    summary: Reports on OpenUnited's migration from React to htmx, including reductions in code and files and the team's reported development experience.
+    tags:
+      - case-study
+      - migration
+      - react
+      - htmx
+    keywords:
+      - OpenUnited
+      - React
+      - htmx
+      - Django
+      - LOC
+      - file types
+      - UX
+    concepts: []
+    category: guide
+    content_type: markdown
+    size: standard
+    grep_hint: null
+    headings:
+      - anchor: before-after-source-code
+        title: Before/After Source Code
+      - anchor: executive-summary
+        title: Executive Summary
+      - anchor: analysis
+        title: Analysis
+    links_to: []
+    links_from: []
+    frontmatter: {}
+    stale: false
+    stale_since: null
+    last_indexed: "2026-12-16T09:58:17Z"
+  - id: htmx-docs:essays/a-real-world-nextjs-to-htmx-port.md
+    source: htmx-docs
+    path: essays/a-real-world-nextjs-to-htmx-port.md
+    title: Next.js to htmx — A Real World Example
+    summary: Describes migrating an open-source URL shortener from Next.js to HTML and htmx, with reported reductions in dependencies, build time, and site size.
+    tags:
+      - case-study
+      - migration
+      - nextjs
+      - htmx
+    keywords:
+      - Next.js
+      - htmx
+      - URL shortener
+      - HTML
+      - dependencies
+      - build step
+      - LOC
+    concepts: []
+    category: guide
+    content_type: markdown
+    size: standard
+    grep_hint: null
+    headings:
+      - anchor: video
+        title: Video
+      - anchor: the-process
+        title: The process
+      - anchor: summary
+        title: Summary
+    links_to: []
+    links_from: []
+    frontmatter: {}
+    stale: false
+    stale_since: null
+    last_indexed: "2026-12-16T09:58:17Z"
+  - id: htmx-docs:essays/a-real-world-wasm-to-htmx-port.md
+    source: htmx-docs
+    path: essays/a-real-world-wasm-to-htmx-port.md
+    title: A Real World wasm to htmx Port
+    summary: Describes Sidekick's rewrite from a Rust and WebAssembly-heavy architecture to a server-rendered htmx application, reporting lower code complexity and faster feature delivery.
+    tags:
+      - case-study
+      - migration
+      - webassembly
+      - htmx
+    keywords:
+      - Sidekick
+      - WASM
+      - Rust
+      - Axum
+      - HTMX
+      - SSR
+      - LOC
+    concepts: []
+    category: guide
+    content_type: markdown
+    size: standard
+    grep_hint: null
+    headings:
+      - anchor: led-astray
+        title: Led astray
+      - anchor: a-better-way
+        title: A better way
+      - anchor: reflection
+        title: Reflection
+    links_to: []
+    links_from: []
+    frontmatter: {}
+    stale: false
+    stale_since: null
+    last_indexed: "2026-12-16T09:58:17Z"
+  - id: htmx-docs:essays/why-gumroad-didnt-choose-htmx.md
+    source: htmx-docs
+    path: essays/why-gumroad-didnt-choose-htmx.md
+    title: Why Gumroad Didn't Choose htmx
+    summary: Explains Gumroad's decision to use React and Next.js instead of htmx for Helper, citing the product's complex interactions, real-time collaboration, tooling, and UX needs.
+    tags:
+      - case-study
+      - technology-choice
+      - react
+      - htmx
+    keywords:
+      - Gumroad
+      - Helper
+      - React
+      - Next.js
+      - drag-and-drop
+      - real-time collaboration
+      - useState
+    concepts: []
+    category: guide
+    content_type: markdown
+    size: standard
+    grep_hint: null
+    headings: []
+    links_to: []
+    links_from: []
+    frontmatter: {}
+    stale: false
+    stale_since: null
+    last_indexed: "2026-12-16T09:58:17Z"
+  - id: htmx-docs:essays/alternatives.md
+    source: htmx-docs
+    path: essays/alternatives.md
+    title: Alternatives to htmx
+    summary: Surveys other hypermedia-oriented libraries and approaches, including Unpoly, Turbo, Datastar, Triptych, and small JavaScript tools.
+    tags:
+      - htmx
+      - hypermedia
+      - alternatives
+      - javascript
+    keywords:
+      - Unpoly
+      - Triptych
+      - fixi.js
+      - Datastar
+      - Hotwire Turbo
+      - htmz
+      - TwinSpark
+    concepts: []
+    category: navigation
+    content_type: markdown
+    size: standard
+    grep_hint: null
+    headings:
+      - anchor: unpoly
+        title: Unpoly
+      - anchor: triptych
+        title: Triptych
+      - anchor: fixi-js
+        title: fixi.js
+      - anchor: datastar
+        title: Datastar
+      - anchor: nomini
+        title: Nomini
+      - anchor: alpine-ajax
+        title: Alpine-ajax
+      - anchor: hotwire-turbo
+        title: Hotwire Turbo
+      - anchor: htmz
+        title: htmz
+      - anchor: twinspark
+        title: TwinSpark
+      - anchor: jquery
+        title: jQuery
+      - anchor: conclusion
+        title: Conclusion
+    links_to: []
+    links_from: []
+    frontmatter: {}
+    stale: false
+    stale_since: null
+    last_indexed: "2026-12-16T09:58:17Z"
+  - id: htmx-docs:essays/htmx-sucks.md
+    source: htmx-docs
+    path: essays/htmx-sucks.md
+    title: htmx sucks
+    summary: Uses satire to present criticisms of htmx, covering its code style, build setup, HTML-centered approach, ecosystem, team model, and tradeoffs against React.
+    tags:
+      - htmx
+      - criticism
+      - satire
+      - javascript
+    keywords:
+      - React
+      - TypeScript
+      - Separation of Concerns
+      - XSS
+      - GraphQL
+      - intercooler.js
+      - jQuery
+    concepts: []
+    category: guide
+    content_type: markdown
+    size: standard
+    grep_hint: null
+    headings:
+      - anchor: the-code-is-crap
+        title: The Code Is Crap
+      - anchor: no-build-tools
+        title: No Build Tools
+      - anchor: no-typescript
+        title: No Typescript
+      - anchor: antiquated-technology
+        title: Antiquated Technology
+      - anchor: no-components
+        title: No Components
+      - anchor: no-front-end-back-end-split
+        title: No Front-End/Back-End Split
+      - anchor: back-end-engineers-make-garbage-uis
+        title: Back-End Engineers Make Garbage UIs
+      - anchor: xss-vulnerabilities
+        title: XSS Vulnerabilities
+      - anchor: no-jobs
+        title: No Jobs
+      - anchor: no-one-to-hire
+        title: No One To Hire
+      - anchor: duplicating-or-more-your-apis
+        title: Duplicating (Or More!) Your APIs
+      - anchor: it-won-t-scale
+        title: It Won't Scale
+      - anchor: the-creator-is-unhinged
+        title: The Creator Is Unhinged
+      - anchor: conclusion
+        title: Conclusion
+    links_to: []
+    links_from: []
+    frontmatter: {}
+    stale: false
+    stale_since: null
+    last_indexed: "2026-12-16T09:58:17Z"
+  - id: htmx-docs:essays/10-tips-for-SSR-HDA-apps.md
+    source: htmx-docs
+    path: essays/10-tips-for-SSR-HDA-apps.md
+    title: 10 Tips For Building SSR/HDA applications
+    summary: Provides practical advice for building server-rendered and hypermedia-driven applications, from server-side factoring and endpoint design to scripting and pragmatic use of interactive islands.
+    tags:
+      - server-side-rendering
+      - hypermedia
+      - architecture
+      - best-practices
+    keywords:
+      - SSR
+      - HDA
+      - MVC
+      - template fragments
+      - HATEOAS
+      - SortableJS
+      - SQL
+    concepts: []
+    category: tutorial
+    content_type: markdown
+    size: standard
+    grep_hint: null
+    headings:
+      - anchor: tip-1-maximize-your-server-side-strengths
+        title: 'Tip 1: Maximize Your Server-Side Strengths'
+      - anchor: tip-2-factor-your-application-on-the-server
+        title: 'Tip 2: Factor Your Application On The Server'
+      - anchor: tip-3-specialize-your-api-end-points
+        title: 'Tip 3: Specialize Your API End Points'
+      - anchor: tip-4-aggressively-refactor-your-api-end-points
+        title: 'Tip 4: Aggressively Refactor Your API End Points'
+      - anchor: tip-5-take-advantage-of-direct-access-to-the-data-store
+        title: 'Tip 5: Take Advantage of Direct Access To The Data Store'
+      - anchor: tip-6-avoid-modals
+        title: 'Tip 6: Avoid Modals'
+      - anchor: tip-7-accept-good-enough-ux
+        title: 'Tip 7: Accept "Good Enough" UX'
+      - anchor: tip-8-when-necessary-create-islands-of-interactivity
+        title: 'Tip 8: When Necessary, Create "Islands of Interactivity"'
+      - anchor: tip-9-don-t-be-afraid-to-script
+        title: 'Tip 9: Don''t Be Afraid To Script!'
+      - anchor: tip-10-be-pragmatic
+        title: 'Tip 10: Be Pragmatic'
+      - anchor: conclusion
+        title: Conclusion
+    links_to: []
+    links_from: []
+    frontmatter: {}
+    stale: false
+    stale_since: null
+    last_indexed: "2026-12-16T09:58:17Z"
+  - id: htmx-docs:essays/web-security-basics-with-htmx.md
+    source: htmx-docs
+    path: essays/web-security-basics-with-htmx.md
+    title: Web Security Basics (with htmx)
+    summary: Gives foundational security guidance for dynamic HTML applications, including trusted routes, auto-escaping templates, safe handling of user content, and cookie protections.
+    tags:
+      - security
+      - htmx
+      - xss
+      - csrf
+      - html
+    keywords:
+      - XSS
+      - CSRF
+      - Secure
+      - HttpOnly
+      - SameSite=Lax
+      - auto-escaping
+      - Content Security Policy
+    concepts: []
+    category: tutorial
+    content_type: markdown
+    size: standard
+    grep_hint: null
+    headings:
+      - anchor: who-is-guide-this-for
+        title: Who is guide this for?
+      - anchor: the-golden-rules
+        title: The Golden Rules
+      - anchor: understanding-the-rules
+        title: Understanding the Rules
+      - anchor: only-call-routes-you-control
+        title: Only call routes you control
+      - anchor: always-use-an-auto-escaping-template-engine
+        title: Always use an auto-escaping template engine
+      - anchor: only-serve-user-generated-content-inside-html-tags
+        title: Only serve user-generated content inside HTML tags
+      - anchor: secure-your-cookies
+        title: Secure your cookies
+      - anchor: breaking-the-rules
+        title: Breaking the rules
+      - anchor: calling-untrusted-apis
+        title: Calling untrusted APIs
+      - anchor: custom-html-controls
+        title: Custom HTML controls
+      - anchor: non-cookie-authentication
+        title: Non-cookie authentication
+      - anchor: bonus-content-security-policy
+        title: 'Bonus: Content Security Policy'
+      - anchor: is-this-a-step-back
+        title: Is this a step back?
+    links_to: []
+    links_from: []
+    frontmatter: {}
+    stale: false
+    stale_since: null
+    last_indexed: "2026-12-16T09:58:17Z"
+  - id: htmx-docs:essays/template-fragments.md
+    source: htmx-docs
+    path: essays/template-fragments.md
+    title: Template Fragments
+    summary: Explains how template fragments enable partial rendering without splitting related markup across multiple files, and lists implementations in several languages and template engines.
+    tags:
+      - server-side-rendering
+      - templates
+      - hypermedia
+      - locality-of-behaviour
+    keywords:
+      - ChillTemplates.render
+      - '#fragment'
+      - Jinja
+      - Thymeleaf
+      - Blade
+      - Twig
+      - Askama
+    concepts: []
+    category: guide
+    content_type: markdown
+    size: standard
+    grep_hint: null
+    headings:
+      - anchor: motivation
+        title: Motivation
+      - anchor: contacts-detail-html
+        title: /contacts/detail.html
+      - anchor: contacts-detail-html
+        title: /contacts/detail.html
+      - anchor: contacts-archive-ui-html
+        title: /contacts/archive-ui.html
+      - anchor: template-fragments-to-the-rescue
+        title: Template Fragments To The Rescue
+      - anchor: contacts-detail-html-using-a-fragment
+        title: /contacts/detail.html Using a Fragment
+      - anchor: known-template-fragment-implementations
+        title: Known Template Fragment Implementations
+    links_to: []
+    links_from: []
+    frontmatter: {}
+    stale: false
+    stale_since: null
+    last_indexed: "2026-12-16T09:58:17Z"
+  - id: htmx-docs:essays/view-transitions.md
+    source: htmx-docs
+    path: essays/view-transitions.md
+    title: View Transitions
+    summary: Shows how CSS animations and the View Transition API can smooth updates in hypermedia applications, with an htmx example using transition-enabled swaps.
+    tags:
+      - htmx
+      - view-transitions
+      - css
+      - animation
+    keywords:
+      - View Transition API
+      - document.startViewTransition
+      - hx-swap
+      - transition:true
+      - CSS
+      - ::view-transition-old
+      - Chrome 111
+    concepts: []
+    category: tutorial
+    content_type: markdown
+    size: standard
+    grep_hint: null
+    headings:
+      - anchor: css-transitions
+        title: CSS Transitions
+      - anchor: the-view-transition-api
+        title: The View Transition API
+      - anchor: a-practical-example
+        title: A Practical Example
+      - anchor: the-css
+        title: The CSS
+      - anchor: the-html
+        title: The HTML
+      - anchor: demo
+        title: Demo
+      - anchor: conclusion
+        title: Conclusion
+    links_to: []
+    links_from: []
+    frontmatter: {}
+    stale: false
+    stale_since: null
+    last_indexed: "2026-12-16T09:58:17Z"
+  - id: htmx-docs:essays/webcomponents-work-great.md
+    source: htmx-docs
+    path: essays/webcomponents-work-great.md
+    title: Web Components Work Great with htmx
+    summary: Demonstrates using Web Components alongside htmx to encapsulate interactive controls in server-rendered HTML, and discusses DOM lifecycles and Shadow DOM support.
+    tags:
+      - htmx
+      - web-components
+      - html
+      - hypermedia
+    keywords:
+      - customElements.define
+      - HTMLElement
+      - Shadow DOM
+      - Light DOM
+      - connectedCallback
+      - innerHTML
+      - HATEOAS
+    concepts: []
+    category: guide
+    content_type: markdown
+    size: standard
+    grep_hint: null
+    headings:
+      - anchor: practical-example
+        title: Practical Example
+      - anchor: don-t-web-components-have-some-problems
+        title: Don't Web Components have some problems?
+      - anchor: bringing-behavior-back-to-the-html
+        title: Bringing Behavior Back to the HTML
+    links_to: []
+    links_from: []
+    frontmatter: {}
+    stale: false
+    stale_since: null
+    last_indexed: "2026-12-16T09:58:17Z"
+  - id: htmx-docs:essays/vendoring.md
+    source: htmx-docs
+    path: essays/vendoring.md
+    title: Vendoring
+    summary: Explains copying dependencies into a project and weighs vendoring's visibility and control against transitive dependency management, supply-chain, and update challenges.
+    tags:
+      - dependencies
+      - vendoring
+      - software-development
+      - security
+    keywords:
+      - npm
+      - package-lock.json
+      - transitive dependencies
+      - supply-chain attacks
+      - htmx
+      - vendor-first
+      - vend
+    concepts: []
+    category: guide
+    content_type: markdown
+    size: standard
+    grep_hint: null
+    headings:
+      - anchor: vendoring-strengths
+        title: Vendoring Strengths
+      - anchor: dependency-managers
+        title: Dependency Managers
+      - anchor: the-trouble-with-dependency-managers
+        title: The Trouble with Dependency Managers
+      - anchor: dependencies-reconsidered
+        title: Dependencies Reconsidered
+      - anchor: software-designed-to-be-vendored
+        title: Software Designed To Be Vendored
+      - anchor: vendor-first-dependency-managers
+        title: Vendor First Dependency Managers?
+    links_to: []
+    links_from: []
+    frontmatter: {}
+    stale: false
+    stale_since: null
+    last_indexed: "2026-12-16T09:58:17Z"
+  - id: htmx-docs:migration-guide-htmx-1.md
+    source: htmx-docs
+    path: migration-guide-htmx-1.md
+    title: htmx 1.x → htmx 2.x Migration Guide
+    summary: Lists compatibility changes and upgrade actions for moving from htmx 1.x to 2.x, including extensions, defaults, event attributes, and API updates.
+    tags:
+      - migration
+      - htmx
+      - compatibility
+    keywords:
+      - htmx.config.scrollBehavior
+      - methodsThatUseUrlParams
+      - selfRequestsOnly
+      - hx-on
+      - makeFragment
+      - api.swap
+    concepts: []
+    category: tutorial
+    content_type: markdown
+    size: standard
+    grep_hint: null
+    headings:
+      - anchor: upgrade-music
+        title: Upgrade Music
+    links_to: []
+    links_from: []
+    frontmatter: {}
+    stale: false
+    stale_since: null
+    last_indexed: "2026-12-16T09:58:17Z"
+  - id: htmx-docs:migration-guide-intercooler.md
+    source: htmx-docs
+    path: migration-guide-intercooler.md
+    title: intercooler.js → htmx Migration Guide
+    summary: Maps Intercooler attributes, headers, events, and API methods to htmx equivalents and describes extensions or scripting workarounds where direct equivalents are unavailable.
+    tags:
+      - migration
+      - intercooler
+      - htmx
+      - api-reference
+    keywords:
+      - ic-action
+      - hx-get
+      - HX-Request
+      - htmx:beforeRequest
+      - htmx.trigger()
+      - htmx.process()
+      - hyperscript
+    concepts: []
+    category: reference
+    content_type: markdown
+    size: standard
+    grep_hint: null
+    headings:
+      - anchor: before-you-begin
+        title: Before you begin
+      - anchor: migration-information
+        title: Migration Information
+      - anchor: attributes
+        title: Attributes
+      - anchor: request-parameters
+        title: Request parameters
+      - anchor: request-headers
+        title: Request headers
+      - anchor: response-headers
+        title: Response headers
+      - anchor: events
+        title: Events
+      - anchor: javascript-api-methods-methods
+        title: JavaScript API methods {#methods}
+      - anchor: meta-tags
+        title: Meta tags
+    links_to: []
+    links_from: []
+    frontmatter: {}
+    stale: false
+    stale_since: null
+    last_indexed: "2026-12-16T09:58:17Z"
+  - id: htmx-docs:migration-guide-hotwire-turbo.md
+    source: htmx-docs
+    path: migration-guide-hotwire-turbo.md
+    title: Hotwire / Turbo ➡️ htmx Migration Guide
+    summary: Provides htmx equivalents for common Turbo features, including Drive-like navigation, Frames, Streams, and event handling.
+    tags:
+      - migration
+      - hotwire
+      - turbo
+      - htmx
+    keywords:
+      - hx-boost
+      - hx-swap
+      - hx-push-url
+      - htmx:configRequest
+      - Turbo Drive
+      - Turbo Frames
+      - Turbo Streams
+    concepts: []
+    category: tutorial
+    content_type: markdown
+    size: standard
+    grep_hint: null
+    headings:
+      - anchor: turbo-drive
+        title: Turbo Drive
+      - anchor: turbo-frames
+        title: Turbo Frames
+      - anchor: turbo-streams
+        title: Turbo Streams
+      - anchor: events
+        title: Events
+      - anchor: stimulus
+        title: Stimulus
+    links_to: []
+    links_from: []
+    frontmatter: {}
+    stale: false
+    stale_since: null
+    last_indexed: "2026-12-16T09:58:17Z"
