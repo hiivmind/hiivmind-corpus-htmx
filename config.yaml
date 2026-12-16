@@ -1,0 +1,39 @@
+# htmx Corpus Configuration
+schema_version: 2
+
+corpus:
+  name: "htmx"
+  display_name: "htmx"
+  keywords:
+    - "htmx"
+    - "ajax"
+    - "hx-boost"
+    - "hx-get"
+    - "hx-post"
+    - "websocket"
+    - "sse"
+    - "hypermedia"
+    - "html over the wire"
+  created_at: "2026-01-10"
+
+# Multiple sources - each with its own type and tracking
+sources:
+  - id: "htmx-docs"
+    type: "git"
+    repo_url: "https://github.com/bigskysoftware/htmx"
+    repo_owner: "bigskysoftware"
+    repo_name: "htmx"
+    branch: "master"
+    docs_root: "www/content"
+    last_commit_sha: "749d5f2"
+    last_indexed_at: "2026-01-10"
+
+index:
+  format: "markdown"
+  last_updated_at: "2026-01-10"
+
+settings:
+  include_patterns:
+    - "**/*.md"
+  exclude_patterns:
+    - "**/node_modules/**"
